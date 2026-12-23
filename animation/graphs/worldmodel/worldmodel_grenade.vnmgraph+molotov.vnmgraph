@@ -1,0 +1,4883 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+	_class = "CNmGraphDocument"
+	m_nVersion = 0
+	m_pRootGraph = 
+	{
+		_class = "CNmGraphDocFlowGraph"
+		m_ID = "e9e984da-3c42-4e5f-992a-425368790a14"
+		m_nodes = 
+		[
+			{
+				_class = "CNmGraphDocIDControlParameterNode"
+				m_ID = "3566b306-527b-4162-a14a-7ccb3012c0ca"
+				m_name = "action"
+				m_floatingComment = ""
+				m_position = [ 0.0, 0.0 ]
+				m_inputPins = [  ]
+				m_outputPins = 
+				[
+					{
+						m_ID = "d32abfff-8666-482e-b3bc-d7bbf7e687c7"
+						m_name = "Value"
+						m_type = "ID"
+						m_bIsDynamicPin = false
+						m_bAllowMultipleOutConnections = true
+					},
+				]
+				m_groupName = ""
+				m_dictionaryParameterBinding = "00000000-0000-0000-0000-000000000000"
+				m_previewStartValue = ""
+				m_expectedValues = [  ]
+			},
+			{
+				_class = "CNmGraphDocIDControlParameterNode"
+				m_ID = "4644afc9-b2cb-4642-ac68-2c7c4daed49c"
+				m_name = "weapon_type"
+				m_floatingComment = ""
+				m_position = [ 350.0, 0.0 ]
+				m_inputPins = [  ]
+				m_outputPins = 
+				[
+					{
+						m_ID = "c6aac1aa-f384-44eb-8dba-f485a508b0ec"
+						m_name = "Value"
+						m_type = "ID"
+						m_bIsDynamicPin = false
+						m_bAllowMultipleOutConnections = true
+					},
+				]
+				m_groupName = ""
+				m_dictionaryParameterBinding = "00000000-0000-0000-0000-000000000000"
+				m_previewStartValue = ""
+				m_expectedValues = [  ]
+			},
+			{
+				_class = "CNmGraphDocIDControlParameterNode"
+				m_ID = "2dfdc1ef-1be8-436b-b483-519005199c3a"
+				m_name = "attack_type"
+				m_floatingComment = ""
+				m_position = [ 700.0, 0.0 ]
+				m_inputPins = [  ]
+				m_outputPins = 
+				[
+					{
+						m_ID = "1f165b3a-d5bb-47b0-88d5-a0eee86adb6b"
+						m_name = "Value"
+						m_type = "ID"
+						m_bIsDynamicPin = false
+						m_bAllowMultipleOutConnections = true
+					},
+				]
+				m_groupName = ""
+				m_dictionaryParameterBinding = "00000000-0000-0000-0000-000000000000"
+				m_previewStartValue = ""
+				m_expectedValues = [  ]
+			},
+			{
+				_class = "CNmGraphDocFloatControlParameterNode"
+				m_ID = "41baed4a-64e5-4fe1-90de-cbd8829364b9"
+				m_name = "move_crouch_amount"
+				m_floatingComment = ""
+				m_position = [ 0.0, 230.0 ]
+				m_inputPins = [  ]
+				m_outputPins = 
+				[
+					{
+						m_ID = "c25e4f52-483e-4a21-aa81-22a0a27e492a"
+						m_name = "Value"
+						m_type = "Float"
+						m_bIsDynamicPin = false
+						m_bAllowMultipleOutConnections = true
+					},
+				]
+				m_groupName = ""
+				m_dictionaryParameterBinding = "00000000-0000-0000-0000-000000000000"
+				m_previewStartValue = 0.0
+				m_previewMin = 0.0
+				m_previewMax = 1.0
+			},
+			{
+				_class = "CNmGraphDocFloatControlParameterNode"
+				m_ID = "9d8152f0-9c1a-42d6-96e8-9e790415401a"
+				m_name = "attack_throw_strength"
+				m_floatingComment = ""
+				m_position = [ 350.0, 230.0 ]
+				m_inputPins = [  ]
+				m_outputPins = 
+				[
+					{
+						m_ID = "4b76c349-98dc-4029-a4e1-3c0ebbb8c08e"
+						m_name = "Value"
+						m_type = "Float"
+						m_bIsDynamicPin = false
+						m_bAllowMultipleOutConnections = true
+					},
+				]
+				m_groupName = ""
+				m_dictionaryParameterBinding = "00000000-0000-0000-0000-000000000000"
+				m_previewStartValue = 0.0
+				m_previewMin = 0.0
+				m_previewMax = 1.0
+			},
+			{
+				_class = "CNmGraphDocBoolControlParameterNode"
+				m_ID = "013c6675-b18d-443a-b2c0-1d194466af03"
+				m_name = "is_defusing"
+				m_floatingComment = ""
+				m_position = [ 700.0, 230.0 ]
+				m_inputPins = [  ]
+				m_outputPins = 
+				[
+					{
+						m_ID = "5d9b2544-3efc-4946-94d1-da02540d5ba4"
+						m_name = "Value"
+						m_type = "Bool"
+						m_bIsDynamicPin = false
+						m_bAllowMultipleOutConnections = true
+					},
+				]
+				m_groupName = ""
+				m_dictionaryParameterBinding = "00000000-0000-0000-0000-000000000000"
+				m_previewStartValue = false
+			},
+			{
+				_class = "CNmGraphDocBoolControlParameterNode"
+				m_ID = "9825cf7a-615c-4bdb-8f7c-f3e4269b810a"
+				m_name = "action_reset"
+				m_floatingComment = ""
+				m_position = [ 0.0, 460.0 ]
+				m_inputPins = [  ]
+				m_outputPins = 
+				[
+					{
+						m_ID = "6a98288e-64c2-445a-bc58-0ab274b440fc"
+						m_name = "Value"
+						m_type = "Bool"
+						m_bIsDynamicPin = false
+						m_bAllowMultipleOutConnections = true
+					},
+				]
+				m_groupName = ""
+				m_dictionaryParameterBinding = "00000000-0000-0000-0000-000000000000"
+				m_previewStartValue = false
+			},
+			{
+				_class = "CNmGraphDocStateMachineNode"
+				m_ID = "f55eadbe-3f04-436e-876a-2f3d2c685397"
+				m_name = "SM"
+				m_floatingComment = ""
+				m_position = [ 350.0, 460.0 ]
+				m_inputPins = [  ]
+				m_outputPins = 
+				[
+					{
+						m_ID = "a2bb0d78-1752-4875-9e5f-231dc2abe28d"
+						m_name = "Pose"
+						m_type = "Pose"
+						m_bIsDynamicPin = false
+						m_bAllowMultipleOutConnections = false
+					},
+				]
+				m_pChildGraph = 
+				{
+					_class = "CNmGraphDocStateMachineGraph"
+					m_ID = "76c1f238-09bd-4074-a5d2-4145606e3485"
+					m_nodes = 
+					[
+						{
+							_class = "CNmGraphDocStateNode"
+							m_ID = "b91e8dc5-bcf7-4e35-b3ea-21d662d01cef"
+							m_name = "Deploy"
+							m_floatingComment = ""
+							m_position = [ 0.0, 0.0 ]
+							m_pChildGraph = 
+							{
+								_class = "CNmGraphDocFlowGraph"
+								m_ID = "2f2888da-0eb5-4a7e-92bc-829fb22dfd7d"
+								m_nodes = 
+								[
+									{
+										_class = "CNmGraphDocBlend1DNode"
+										m_ID = "510ea3c5-64bf-4312-a4c0-22fc5f70c211"
+										m_name = "Blend 1D"
+										m_floatingComment = ""
+										m_position = [ 520.0, 140.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "54609a8e-fe48-4693-b0a9-986ff5953014"
+												m_name = "Parameter"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "fa725313-7288-4988-a2bf-a4fb8008b0bc"
+												m_name = "deploy (0)"
+												m_type = "Pose"
+												m_bIsDynamicPin = true
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "4c65832a-c13a-4b69-ab3c-27ee84500a4f"
+												m_name = "deploy_crouch (1)"
+												m_type = "Pose"
+												m_bIsDynamicPin = true
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "64148be6-20b4-430e-af29-99524ce9a66c"
+												m_name = "Pose"
+												m_type = "Pose"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_blendSpace = 
+										{
+											m_points = 
+											[
+												{
+													m_name = "deploy"
+													m_flValue = 0.0
+													m_pinID = "fa725313-7288-4988-a2bf-a4fb8008b0bc"
+												},
+												{
+													m_name = "deploy_crouch"
+													m_flValue = 1.0
+													m_pinID = "4c65832a-c13a-4b69-ab3c-27ee84500a4f"
+												},
+											]
+										}
+										m_bAllowLooping = false
+									},
+									{
+										_class = "CNmGraphDocFloatParameterReferenceNode"
+										m_ID = "06bcfef0-9c3b-405a-aa1d-ef08d1870b9b"
+										m_name = "move_crouch_amount"
+										m_floatingComment = ""
+										m_position = [ 0.0, 0.0 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "4f2c6370-3b5c-40b0-837a-1d2686db543a"
+												m_name = "Value"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "41baed4a-64e5-4fe1-90de-cbd8829364b9"
+										m_parameterValueType = "Float"
+										m_parameterName = "move_crouch_amount"
+										m_parameterGroupName = ""
+									},
+									{
+										_class = "CNmGraphDocClipNode"
+										m_ID = "5bf8e78f-0c0f-4a45-838e-a93119307761"
+										m_name = "deploy"
+										m_floatingComment = ""
+										m_position = [ 0.0, 140.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "61707ebf-9cde-4211-9d39-151f5edb8e8d"
+												m_name = "Play In Reverse"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "c724df86-f3b7-4fe6-b1bf-138e7c8aeba6"
+												m_name = "Reset Time"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "8b04bc4d-0dcc-4185-aba0-84a5529f5ebe"
+												m_name = "Pose"
+												m_type = "Pose"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_pDefaultVariationData = 
+										{
+											_class = "CNmGraphDocClipNode::CData"
+											m_clip = "animation/anims/world/grenade/grenade_molotov/draw_molotov.vnmclip"
+											m_flSpeedMultiplier = 1.0
+											m_nStartSyncEventOffset = 0
+										}
+										m_overrides = [  ]
+										m_defaultResourceName = ""
+										m_bSampleRootMotion = true
+										m_bAllowLooping = false
+										m_graphEvents = [  ]
+									},
+									{
+										_class = "CNmGraphDocClipNode"
+										m_ID = "1b1c1246-d48e-4581-ad70-ccc06b570315"
+										m_name = "deploy_crouch"
+										m_floatingComment = ""
+										m_position = [ 0.0, 280.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "469f8618-d8f2-4ce5-94fc-3b06bfc0ff47"
+												m_name = "Play In Reverse"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "38500448-bf52-4a4a-b6cf-f0a6d1475d9a"
+												m_name = "Reset Time"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "7144c5a6-1d09-4a6d-83dd-15576ab3a423"
+												m_name = "Pose"
+												m_type = "Pose"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_pDefaultVariationData = 
+										{
+											_class = "CNmGraphDocClipNode::CData"
+											m_clip = "animation/anims/world/grenade/grenade_molotov/draw_crouch_molotov.vnmclip"
+											m_flSpeedMultiplier = 1.0
+											m_nStartSyncEventOffset = 0
+										}
+										m_overrides = [  ]
+										m_defaultResourceName = ""
+										m_bSampleRootMotion = true
+										m_bAllowLooping = false
+										m_graphEvents = [  ]
+									},
+									{
+										_class = "CNmGraphDocPoseResultNode"
+										m_ID = "d92ed43f-7682-462e-8f86-7abfafc038d4"
+										m_name = ""
+										m_floatingComment = ""
+										m_position = [ 1040.0, 140.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "80418162-d44c-4697-bc0a-b1ae6ea21207"
+												m_name = "Out"
+												m_type = "Pose"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = [  ]
+										m_resultType = "Pose"
+									},
+								]
+								m_graphType = "BlendTree"
+								m_viewOffset = [ 0.0, 0.0 ]
+								m_flViewZoom = 1.0
+								m_connections = 
+								[
+									{
+										m_ID = "4ac269b3-84af-4b43-ad9d-28d63307a723"
+										m_fromNodeID = "06bcfef0-9c3b-405a-aa1d-ef08d1870b9b"
+										m_outputPinID = "4f2c6370-3b5c-40b0-837a-1d2686db543a"
+										m_toNodeID = "510ea3c5-64bf-4312-a4c0-22fc5f70c211"
+										m_inputPinID = "54609a8e-fe48-4693-b0a9-986ff5953014"
+									},
+									{
+										m_ID = "e71dd577-397d-4d04-84a8-8c5b75aadf19"
+										m_fromNodeID = "5bf8e78f-0c0f-4a45-838e-a93119307761"
+										m_outputPinID = "8b04bc4d-0dcc-4185-aba0-84a5529f5ebe"
+										m_toNodeID = "510ea3c5-64bf-4312-a4c0-22fc5f70c211"
+										m_inputPinID = "fa725313-7288-4988-a2bf-a4fb8008b0bc"
+									},
+									{
+										m_ID = "1ebce784-4659-4d10-9c45-f133575b4e2e"
+										m_fromNodeID = "1b1c1246-d48e-4581-ad70-ccc06b570315"
+										m_outputPinID = "7144c5a6-1d09-4a6d-83dd-15576ab3a423"
+										m_toNodeID = "510ea3c5-64bf-4312-a4c0-22fc5f70c211"
+										m_inputPinID = "4c65832a-c13a-4b69-ab3c-27ee84500a4f"
+									},
+									{
+										m_ID = "57a01457-3a20-4281-8f96-d534957bc19c"
+										m_fromNodeID = "510ea3c5-64bf-4312-a4c0-22fc5f70c211"
+										m_outputPinID = "64148be6-20b4-430e-af29-99524ce9a66c"
+										m_toNodeID = "d92ed43f-7682-462e-8f86-7abfafc038d4"
+										m_inputPinID = "80418162-d44c-4697-bc0a-b1ae6ea21207"
+									},
+								]
+							}
+							m_pSecondaryGraph = 
+							{
+								_class = "CNmGraphDocFlowGraph"
+								m_ID = "c9882ab7-8fe7-4628-902d-24339a53595e"
+								m_nodes = 
+								[
+									{
+										_class = "CNmGraphDocStateLayerDataNode"
+										m_ID = "371c6c6e-222b-44f0-9f25-78d74b115d37"
+										m_name = ""
+										m_floatingComment = ""
+										m_position = [ 0.0, 0.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "624b241d-a27b-4f74-bc77-73ac90993149"
+												m_name = "Layer Weight"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "c5264378-8d0d-48c7-93d8-279b8eebef0d"
+												m_name = "Root Motion Weight"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "d4f2a864-077f-4143-9d6e-f0259e49902b"
+												m_name = "Layer Mask"
+												m_type = "BoneMask"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = [  ]
+										m_resultType = "Special"
+									},
+								]
+								m_graphType = "ValueTree"
+								m_viewOffset = [ 0.0, 0.0 ]
+								m_flViewZoom = 1.0
+								m_connections = [  ]
+							}
+							m_type = "BlendTreeState"
+							m_cloneSourceStateID = "00000000-0000-0000-0000-000000000000"
+							m_stateEvents = [  ]
+							m_timedStateEvents = 
+							[
+								{
+									m_ID = "WPN_DISABLE_HAND_IK"
+									m_type = "TimeElapsed"
+									m_comparisonOperator = "LessThanEqual"
+									m_flTimeValueSeconds = 0.3
+								},
+							]
+							m_events = [  ]
+							m_entryEvents = [  ]
+							m_executeEvents = [  ]
+							m_exitEvents = [  ]
+							m_timeRemainingEvents = [  ]
+							m_timeElapsedEvents = [  ]
+							m_bUseActualElapsedTimeInStateForTimedEvents = false
+						},
+						{
+							_class = "CNmGraphDocStateNode"
+							m_ID = "fef1bd75-698d-4376-b0a9-39d31d9a9b38"
+							m_name = "Attack"
+							m_floatingComment = ""
+							m_position = [ 0.0, 0.0 ]
+							m_pChildGraph = 
+							{
+								_class = "CNmGraphDocFlowGraph"
+								m_ID = "3a7aa1d5-11d4-427c-b2a4-94ef5ae09a92"
+								m_nodes = 
+								[
+									{
+										_class = "CNmGraphDocStateMachineNode"
+										m_ID = "5a23e950-6fff-4848-9cef-5c2c95561909"
+										m_name = "SM"
+										m_floatingComment = ""
+										m_position = [ 0.0, 0.0 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "01b4b94f-d3bd-47f8-b5a8-269581c1fd0d"
+												m_name = "Pose"
+												m_type = "Pose"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_pChildGraph = 
+										{
+											_class = "CNmGraphDocStateMachineGraph"
+											m_ID = "436b7107-82e7-4ff2-8c63-d43616a9a28a"
+											m_nodes = 
+											[
+												{
+													_class = "CNmGraphDocStateNode"
+													m_ID = "13b61ca3-dfd4-423a-8519-92e068ca54b4"
+													m_name = "Throw"
+													m_floatingComment = ""
+													m_position = [ 0.0, 0.0 ]
+													m_pChildGraph = 
+													{
+														_class = "CNmGraphDocFlowGraph"
+														m_ID = "066e8184-9497-4a4a-ad0d-b78292af2540"
+														m_nodes = 
+														[
+															{
+																_class = "CNmGraphDocStateMachineNode"
+																m_ID = "e6570828-111f-4bc0-bae5-2cbe41dd22d9"
+																m_name = "SM"
+																m_floatingComment = ""
+																m_position = [ 0.0, 0.0 ]
+																m_inputPins = [  ]
+																m_outputPins = 
+																[
+																	{
+																		m_ID = "e808d6b7-9ab8-4355-b2d8-749bd7662bb3"
+																		m_name = "Pose"
+																		m_type = "Pose"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_pChildGraph = 
+																{
+																	_class = "CNmGraphDocStateMachineGraph"
+																	m_ID = "c27ab8e2-a7ed-4696-b455-760a956b53e4"
+																	m_nodes = 
+																	[
+																		{
+																			_class = "CNmGraphDocStateNode"
+																			m_ID = "401066ab-1dba-48d6-b7d0-4ecd9c1f7fe8"
+																			m_name = "Underhand"
+																			m_floatingComment = ""
+																			m_position = [ 0.0, 0.0 ]
+																			m_pChildGraph = 
+																			{
+																				_class = "CNmGraphDocFlowGraph"
+																				m_ID = "163960cb-2270-4d4a-993f-02f4e8207419"
+																				m_nodes = 
+																				[
+																					{
+																						_class = "CNmGraphDocBlend1DNode"
+																						m_ID = "470d7d97-2e06-4804-b8ea-223f5d86c11c"
+																						m_name = "Blend 1D"
+																						m_floatingComment = ""
+																						m_position = [ 520.0, 140.0 ]
+																						m_inputPins = 
+																						[
+																							{
+																								m_ID = "73ce7e19-db98-40f8-b2b4-f16eb8b7a72c"
+																								m_name = "Parameter"
+																								m_type = "Float"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "ac82865c-6d53-4833-940a-36322ca9a824"
+																								m_name = "throw_stand (0)"
+																								m_type = "Pose"
+																								m_bIsDynamicPin = true
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "1ca3d10a-c69b-47f5-85ac-a2f0f6bfb3b1"
+																								m_name = "throw_crouch (1)"
+																								m_type = "Pose"
+																								m_bIsDynamicPin = true
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_outputPins = 
+																						[
+																							{
+																								m_ID = "dcd48cd8-a627-427e-af5d-e38ec925366f"
+																								m_name = "Pose"
+																								m_type = "Pose"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_blendSpace = 
+																						{
+																							m_points = 
+																							[
+																								{
+																									m_name = "throw_stand"
+																									m_flValue = 0.0
+																									m_pinID = "ac82865c-6d53-4833-940a-36322ca9a824"
+																								},
+																								{
+																									m_name = "throw_crouch"
+																									m_flValue = 1.0
+																									m_pinID = "1ca3d10a-c69b-47f5-85ac-a2f0f6bfb3b1"
+																								},
+																							]
+																						}
+																						m_bAllowLooping = false
+																					},
+																					{
+																						_class = "CNmGraphDocFloatParameterReferenceNode"
+																						m_ID = "a47c9b0e-e85a-41ba-a7ed-cf4055dca00b"
+																						m_name = "move_crouch_amount"
+																						m_floatingComment = ""
+																						m_position = [ 0.0, 0.0 ]
+																						m_inputPins = [  ]
+																						m_outputPins = 
+																						[
+																							{
+																								m_ID = "7cbc31a0-9900-40f6-babf-3819e0436ffb"
+																								m_name = "Value"
+																								m_type = "Float"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = true
+																							},
+																						]
+																						m_parameterUUID = "41baed4a-64e5-4fe1-90de-cbd8829364b9"
+																						m_parameterValueType = "Float"
+																						m_parameterName = "move_crouch_amount"
+																						m_parameterGroupName = ""
+																					},
+																					{
+																						_class = "CNmGraphDocClipNode"
+																						m_ID = "f5dc4317-73a6-47d5-afef-b6534772ff4a"
+																						m_name = "throw_stand"
+																						m_floatingComment = ""
+																						m_position = [ 0.0, 140.0 ]
+																						m_inputPins = 
+																						[
+																							{
+																								m_ID = "0916d637-eb60-451d-a6da-ecf0012f01a0"
+																								m_name = "Play In Reverse"
+																								m_type = "Bool"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "4db22bee-ec15-4f51-8c8e-51f1b552aaf7"
+																								m_name = "Reset Time"
+																								m_type = "Bool"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_outputPins = 
+																						[
+																							{
+																								m_ID = "09ee2574-7bc7-4e3b-a10e-d4a5fc375e49"
+																								m_name = "Pose"
+																								m_type = "Pose"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_pDefaultVariationData = 
+																						{
+																							_class = "CNmGraphDocClipNode::CData"
+																							m_clip = "animation/anims/world/grenade/_default_grenade/throw_underhand_grenade.vnmclip"
+																							m_flSpeedMultiplier = 1.0
+																							m_nStartSyncEventOffset = 0
+																						}
+																						m_overrides = [  ]
+																						m_defaultResourceName = ""
+																						m_bSampleRootMotion = true
+																						m_bAllowLooping = false
+																						m_graphEvents = [  ]
+																					},
+																					{
+																						_class = "CNmGraphDocClipNode"
+																						m_ID = "957188d7-3cdf-46d4-833e-a9cba91eba22"
+																						m_name = "throw_crouch"
+																						m_floatingComment = ""
+																						m_position = [ 0.0, 280.0 ]
+																						m_inputPins = 
+																						[
+																							{
+																								m_ID = "0d15fa4d-78c1-414a-b738-4a9d63513443"
+																								m_name = "Play In Reverse"
+																								m_type = "Bool"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "ad3bf887-50c3-4215-91c5-d25015427e4b"
+																								m_name = "Reset Time"
+																								m_type = "Bool"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_outputPins = 
+																						[
+																							{
+																								m_ID = "9006fa40-c3b5-4f06-aef7-e8324939727c"
+																								m_name = "Pose"
+																								m_type = "Pose"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_pDefaultVariationData = 
+																						{
+																							_class = "CNmGraphDocClipNode::CData"
+																							m_clip = "animation/anims/world/grenade/_default_grenade/crouch_throw_near_grenade.vnmclip"
+																							m_flSpeedMultiplier = 1.0
+																							m_nStartSyncEventOffset = 0
+																						}
+																						m_overrides = [  ]
+																						m_defaultResourceName = ""
+																						m_bSampleRootMotion = true
+																						m_bAllowLooping = false
+																						m_graphEvents = [  ]
+																					},
+																					{
+																						_class = "CNmGraphDocPoseResultNode"
+																						m_ID = "d59dcd5d-9420-4d45-8b4d-43eb94a582bb"
+																						m_name = ""
+																						m_floatingComment = ""
+																						m_position = [ 1040.0, 140.0 ]
+																						m_inputPins = 
+																						[
+																							{
+																								m_ID = "1d4ec371-666b-413e-81c2-62a3088e867c"
+																								m_name = "Out"
+																								m_type = "Pose"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_outputPins = [  ]
+																						m_resultType = "Pose"
+																					},
+																				]
+																				m_graphType = "BlendTree"
+																				m_viewOffset = [ 0.0, 0.0 ]
+																				m_flViewZoom = 1.0
+																				m_connections = 
+																				[
+																					{
+																						m_ID = "33cfd1dd-2f2e-46f0-85c2-ad3bddd420f7"
+																						m_fromNodeID = "a47c9b0e-e85a-41ba-a7ed-cf4055dca00b"
+																						m_outputPinID = "7cbc31a0-9900-40f6-babf-3819e0436ffb"
+																						m_toNodeID = "470d7d97-2e06-4804-b8ea-223f5d86c11c"
+																						m_inputPinID = "73ce7e19-db98-40f8-b2b4-f16eb8b7a72c"
+																					},
+																					{
+																						m_ID = "8783331e-f330-4051-aad2-bf8610a56e3c"
+																						m_fromNodeID = "f5dc4317-73a6-47d5-afef-b6534772ff4a"
+																						m_outputPinID = "09ee2574-7bc7-4e3b-a10e-d4a5fc375e49"
+																						m_toNodeID = "470d7d97-2e06-4804-b8ea-223f5d86c11c"
+																						m_inputPinID = "ac82865c-6d53-4833-940a-36322ca9a824"
+																					},
+																					{
+																						m_ID = "c6a6eb8e-9245-4a86-a7b9-c650a80b7206"
+																						m_fromNodeID = "957188d7-3cdf-46d4-833e-a9cba91eba22"
+																						m_outputPinID = "9006fa40-c3b5-4f06-aef7-e8324939727c"
+																						m_toNodeID = "470d7d97-2e06-4804-b8ea-223f5d86c11c"
+																						m_inputPinID = "1ca3d10a-c69b-47f5-85ac-a2f0f6bfb3b1"
+																					},
+																					{
+																						m_ID = "3b027d00-9673-439e-8851-cd1b778c1506"
+																						m_fromNodeID = "470d7d97-2e06-4804-b8ea-223f5d86c11c"
+																						m_outputPinID = "dcd48cd8-a627-427e-af5d-e38ec925366f"
+																						m_toNodeID = "d59dcd5d-9420-4d45-8b4d-43eb94a582bb"
+																						m_inputPinID = "1d4ec371-666b-413e-81c2-62a3088e867c"
+																					},
+																				]
+																			}
+																			m_pSecondaryGraph = 
+																			{
+																				_class = "CNmGraphDocFlowGraph"
+																				m_ID = "e1f97d34-f114-4209-979a-cfabe2d61871"
+																				m_nodes = 
+																				[
+																					{
+																						_class = "CNmGraphDocStateLayerDataNode"
+																						m_ID = "56cf86d4-6e2b-4f8f-b5f1-22c4f8d1e4fe"
+																						m_name = ""
+																						m_floatingComment = ""
+																						m_position = [ 0.0, 0.0 ]
+																						m_inputPins = 
+																						[
+																							{
+																								m_ID = "94ea6990-0a77-4e47-bcad-76c0a331be5a"
+																								m_name = "Layer Weight"
+																								m_type = "Float"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "62528fdd-d549-450a-8bb6-753258f5f1a5"
+																								m_name = "Root Motion Weight"
+																								m_type = "Float"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "3e619eb1-890e-43c5-b994-800710418e4b"
+																								m_name = "Layer Mask"
+																								m_type = "BoneMask"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_outputPins = [  ]
+																						m_resultType = "Special"
+																					},
+																				]
+																				m_graphType = "ValueTree"
+																				m_viewOffset = [ 0.0, 0.0 ]
+																				m_flViewZoom = 1.0
+																				m_connections = [  ]
+																			}
+																			m_type = "BlendTreeState"
+																			m_cloneSourceStateID = "00000000-0000-0000-0000-000000000000"
+																			m_stateEvents = [  ]
+																			m_timedStateEvents = [  ]
+																			m_events = [  ]
+																			m_entryEvents = [  ]
+																			m_executeEvents = [  ]
+																			m_exitEvents = [  ]
+																			m_timeRemainingEvents = [  ]
+																			m_timeElapsedEvents = [  ]
+																			m_bUseActualElapsedTimeInStateForTimedEvents = false
+																		},
+																		{
+																			_class = "CNmGraphDocStateNode"
+																			m_ID = "488ad7ec-0eff-443b-9e39-ea895740dd5b"
+																			m_name = "Overhand"
+																			m_floatingComment = ""
+																			m_position = [ 0.0, 0.0 ]
+																			m_pChildGraph = 
+																			{
+																				_class = "CNmGraphDocFlowGraph"
+																				m_ID = "b05f2e30-a0ab-4dbb-bd11-e8ab24a25e7e"
+																				m_nodes = 
+																				[
+																					{
+																						_class = "CNmGraphDocBlend1DNode"
+																						m_ID = "9857390f-d0e7-43f1-87c1-4c34a6e635cf"
+																						m_name = "Blend 1D"
+																						m_floatingComment = ""
+																						m_position = [ 520.0, 140.0 ]
+																						m_inputPins = 
+																						[
+																							{
+																								m_ID = "da9b2ef5-ad86-48ad-8e8d-8923540b685a"
+																								m_name = "Parameter"
+																								m_type = "Float"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "bb35c90d-cfb3-4637-8150-955517639f95"
+																								m_name = "throw_stand (0)"
+																								m_type = "Pose"
+																								m_bIsDynamicPin = true
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "787c3e88-2e84-406d-a904-740430d8ea8b"
+																								m_name = "throw_crouch (1)"
+																								m_type = "Pose"
+																								m_bIsDynamicPin = true
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_outputPins = 
+																						[
+																							{
+																								m_ID = "ede3cac1-9024-4c8c-8e6f-3032c63f62d7"
+																								m_name = "Pose"
+																								m_type = "Pose"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_blendSpace = 
+																						{
+																							m_points = 
+																							[
+																								{
+																									m_name = "throw_stand"
+																									m_flValue = 0.0
+																									m_pinID = "bb35c90d-cfb3-4637-8150-955517639f95"
+																								},
+																								{
+																									m_name = "throw_crouch"
+																									m_flValue = 1.0
+																									m_pinID = "787c3e88-2e84-406d-a904-740430d8ea8b"
+																								},
+																							]
+																						}
+																						m_bAllowLooping = false
+																					},
+																					{
+																						_class = "CNmGraphDocFloatParameterReferenceNode"
+																						m_ID = "0c9514f9-fff5-4b80-8c4b-16785e0acd34"
+																						m_name = "move_crouch_amount"
+																						m_floatingComment = ""
+																						m_position = [ 0.0, 0.0 ]
+																						m_inputPins = [  ]
+																						m_outputPins = 
+																						[
+																							{
+																								m_ID = "484d2acb-3f1b-4c8d-86d9-56242d76e42a"
+																								m_name = "Value"
+																								m_type = "Float"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = true
+																							},
+																						]
+																						m_parameterUUID = "41baed4a-64e5-4fe1-90de-cbd8829364b9"
+																						m_parameterValueType = "Float"
+																						m_parameterName = "move_crouch_amount"
+																						m_parameterGroupName = ""
+																					},
+																					{
+																						_class = "CNmGraphDocClipNode"
+																						m_ID = "cc46838a-f49c-4093-9952-977e3a3b10b8"
+																						m_name = "throw_stand"
+																						m_floatingComment = ""
+																						m_position = [ 0.0, 140.0 ]
+																						m_inputPins = 
+																						[
+																							{
+																								m_ID = "4a52fe1f-1181-482c-87a0-a857137e227b"
+																								m_name = "Play In Reverse"
+																								m_type = "Bool"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "13ac4acf-10b4-4de0-a565-05fd5b8c3ee8"
+																								m_name = "Reset Time"
+																								m_type = "Bool"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_outputPins = 
+																						[
+																							{
+																								m_ID = "623d9424-9f8a-4ae8-a58c-b5a9c90da339"
+																								m_name = "Pose"
+																								m_type = "Pose"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_pDefaultVariationData = 
+																						{
+																							_class = "CNmGraphDocClipNode::CData"
+																							m_clip = "animation/anims/world/grenade/_default_grenade/throw_overhand_grenade.vnmclip"
+																							m_flSpeedMultiplier = 1.0
+																							m_nStartSyncEventOffset = 0
+																						}
+																						m_overrides = [  ]
+																						m_defaultResourceName = ""
+																						m_bSampleRootMotion = true
+																						m_bAllowLooping = false
+																						m_graphEvents = [  ]
+																					},
+																					{
+																						_class = "CNmGraphDocClipNode"
+																						m_ID = "bf169518-a0e9-4b44-b31f-ef0f414fd437"
+																						m_name = "throw_crouch"
+																						m_floatingComment = ""
+																						m_position = [ 0.0, 280.0 ]
+																						m_inputPins = 
+																						[
+																							{
+																								m_ID = "4d4b47fd-97c3-435e-8fa7-7c599548d79e"
+																								m_name = "Play In Reverse"
+																								m_type = "Bool"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "d4c541d0-1bd1-407e-854d-3b517de41cff"
+																								m_name = "Reset Time"
+																								m_type = "Bool"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_outputPins = 
+																						[
+																							{
+																								m_ID = "912dca75-ba98-48d6-86ac-c9e4fc4b69a6"
+																								m_name = "Pose"
+																								m_type = "Pose"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_pDefaultVariationData = 
+																						{
+																							_class = "CNmGraphDocClipNode::CData"
+																							m_clip = "animation/anims/world/grenade/_default_grenade/crouch_throw_far_grenade.vnmclip"
+																							m_flSpeedMultiplier = 1.0
+																							m_nStartSyncEventOffset = 0
+																						}
+																						m_overrides = [  ]
+																						m_defaultResourceName = ""
+																						m_bSampleRootMotion = true
+																						m_bAllowLooping = false
+																						m_graphEvents = [  ]
+																					},
+																					{
+																						_class = "CNmGraphDocPoseResultNode"
+																						m_ID = "635aba54-02db-4231-bb71-f58e169e2d29"
+																						m_name = ""
+																						m_floatingComment = ""
+																						m_position = [ 1040.0, 140.0 ]
+																						m_inputPins = 
+																						[
+																							{
+																								m_ID = "29888149-774a-4a85-bd0d-d643a3547842"
+																								m_name = "Out"
+																								m_type = "Pose"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_outputPins = [  ]
+																						m_resultType = "Pose"
+																					},
+																				]
+																				m_graphType = "BlendTree"
+																				m_viewOffset = [ 0.0, 0.0 ]
+																				m_flViewZoom = 1.0
+																				m_connections = 
+																				[
+																					{
+																						m_ID = "d6cd04e2-dec9-4396-ac57-274cc79d6b06"
+																						m_fromNodeID = "0c9514f9-fff5-4b80-8c4b-16785e0acd34"
+																						m_outputPinID = "484d2acb-3f1b-4c8d-86d9-56242d76e42a"
+																						m_toNodeID = "9857390f-d0e7-43f1-87c1-4c34a6e635cf"
+																						m_inputPinID = "da9b2ef5-ad86-48ad-8e8d-8923540b685a"
+																					},
+																					{
+																						m_ID = "4ef263e8-2cf7-4e1d-a38f-59ab540fcbb8"
+																						m_fromNodeID = "cc46838a-f49c-4093-9952-977e3a3b10b8"
+																						m_outputPinID = "623d9424-9f8a-4ae8-a58c-b5a9c90da339"
+																						m_toNodeID = "9857390f-d0e7-43f1-87c1-4c34a6e635cf"
+																						m_inputPinID = "bb35c90d-cfb3-4637-8150-955517639f95"
+																					},
+																					{
+																						m_ID = "a4937db0-9745-47ce-80b2-e8d484d8b565"
+																						m_fromNodeID = "bf169518-a0e9-4b44-b31f-ef0f414fd437"
+																						m_outputPinID = "912dca75-ba98-48d6-86ac-c9e4fc4b69a6"
+																						m_toNodeID = "9857390f-d0e7-43f1-87c1-4c34a6e635cf"
+																						m_inputPinID = "787c3e88-2e84-406d-a904-740430d8ea8b"
+																					},
+																					{
+																						m_ID = "95c2fae4-dcfc-4c63-8cbc-387a669cb454"
+																						m_fromNodeID = "9857390f-d0e7-43f1-87c1-4c34a6e635cf"
+																						m_outputPinID = "ede3cac1-9024-4c8c-8e6f-3032c63f62d7"
+																						m_toNodeID = "635aba54-02db-4231-bb71-f58e169e2d29"
+																						m_inputPinID = "29888149-774a-4a85-bd0d-d643a3547842"
+																					},
+																				]
+																			}
+																			m_pSecondaryGraph = 
+																			{
+																				_class = "CNmGraphDocFlowGraph"
+																				m_ID = "28a40b25-ffe0-426c-ab10-568c08dea16b"
+																				m_nodes = 
+																				[
+																					{
+																						_class = "CNmGraphDocStateLayerDataNode"
+																						m_ID = "90fb8fd0-a7cd-4a00-b97e-622751f9f640"
+																						m_name = ""
+																						m_floatingComment = ""
+																						m_position = [ 0.0, 0.0 ]
+																						m_inputPins = 
+																						[
+																							{
+																								m_ID = "fdb75a04-ac91-42f4-b9b2-9473c3003152"
+																								m_name = "Layer Weight"
+																								m_type = "Float"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "7ddc993d-8194-4e02-8fc3-cbec610456ab"
+																								m_name = "Root Motion Weight"
+																								m_type = "Float"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "ca96b949-4129-4a77-93e2-220b77a271ed"
+																								m_name = "Layer Mask"
+																								m_type = "BoneMask"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_outputPins = [  ]
+																						m_resultType = "Special"
+																					},
+																				]
+																				m_graphType = "ValueTree"
+																				m_viewOffset = [ 0.0, 0.0 ]
+																				m_flViewZoom = 1.0
+																				m_connections = [  ]
+																			}
+																			m_type = "BlendTreeState"
+																			m_cloneSourceStateID = "00000000-0000-0000-0000-000000000000"
+																			m_stateEvents = [  ]
+																			m_timedStateEvents = [  ]
+																			m_events = [  ]
+																			m_entryEvents = [  ]
+																			m_executeEvents = [  ]
+																			m_exitEvents = [  ]
+																			m_timeRemainingEvents = [  ]
+																			m_timeElapsedEvents = [  ]
+																			m_bUseActualElapsedTimeInStateForTimedEvents = false
+																		},
+																		{
+																			_class = "CNmGraphDocEntryStateOverrideConduitNode"
+																			m_ID = "628253d3-57f2-449a-89bd-3d939dbb4a6a"
+																			m_name = ""
+																			m_floatingComment = ""
+																			m_position = [ 0.0, 0.0 ]
+																			m_pSecondaryGraph = 
+																			{
+																				_class = "CNmGraphDocFlowGraph"
+																				m_ID = "b749e84d-c62e-46bb-aadf-a41a64c17631"
+																				m_nodes = 
+																				[
+																					{
+																						_class = "CNmGraphDocEntryStateOverrideConditionsNode"
+																						m_ID = "d53a711a-e7fb-4512-be2a-83a1a7dddda6"
+																						m_name = ""
+																						m_floatingComment = ""
+																						m_position = [ 1560.0, 53.458717 ]
+																						m_inputPins = 
+																						[
+																							{
+																								m_ID = "b0b88195-ce1e-48b1-be3d-ef45015a2121"
+																								m_name = "Underhand"
+																								m_type = "Bool"
+																								m_bIsDynamicPin = true
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "657aff7d-084c-4fc3-b25e-a12456a848f4"
+																								m_name = "Overhand"
+																								m_type = "Bool"
+																								m_bIsDynamicPin = true
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_outputPins = [  ]
+																						m_resultType = "Special"
+																						m_pinToStateMapping = 
+																						[
+																							"401066ab-1dba-48d6-b7d0-4ecd9c1f7fe8",
+																							"488ad7ec-0eff-443b-9e39-ea895740dd5b",
+																						]
+																					},
+																					{
+																						_class = "CNmGraphDocFloatComparisonNode"
+																						m_ID = "6061966a-bf4c-4016-b7f3-ec41c55125c9"
+																						m_name = "Float Comparison"
+																						m_floatingComment = ""
+																						m_position = [ 520.0, 53.458717 ]
+																						m_inputPins = 
+																						[
+																							{
+																								m_ID = "7623637c-25ea-416e-9add-e697086ec77e"
+																								m_name = "Float"
+																								m_type = "Float"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "7df74912-efc6-4623-b354-1d14b83c2af7"
+																								m_name = "Comparand (Optional)"
+																								m_type = "Float"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_outputPins = 
+																						[
+																							{
+																								m_ID = "2f01d86d-14c0-48c5-a0bb-db8bc43d7b1a"
+																								m_name = "Result"
+																								m_type = "Bool"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = true
+																							},
+																						]
+																						m_comparison = "LessThanEqual"
+																						m_flComparisonValue = 0.33
+																						m_flEpsilon = 0.0
+																					},
+																					{
+																						_class = "CNmGraphDocFloatParameterReferenceNode"
+																						m_ID = "4f9543b0-449b-4dba-8ba8-dd6a2a1c7090"
+																						m_name = "attack_throw_strength"
+																						m_floatingComment = ""
+																						m_position = [ 0.0, 53.458717 ]
+																						m_inputPins = [  ]
+																						m_outputPins = 
+																						[
+																							{
+																								m_ID = "44c1ba81-d9c3-4325-8931-31df2349fcf5"
+																								m_name = "Value"
+																								m_type = "Float"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = true
+																							},
+																						]
+																						m_parameterUUID = "9d8152f0-9c1a-42d6-96e8-9e790415401a"
+																						m_parameterValueType = "Float"
+																						m_parameterName = "attack_throw_strength"
+																						m_parameterGroupName = ""
+																					},
+																					{
+																						_class = "CNmGraphDocNotNode"
+																						m_ID = "4e177f2d-565a-40b3-a0de-fb72edd1ff9a"
+																						m_name = "Not"
+																						m_floatingComment = ""
+																						m_position = [ 1040.0, 0.0 ]
+																						m_inputPins = 
+																						[
+																							{
+																								m_ID = "81e3d6b4-ec7f-4dee-bf8b-589d00efbf2c"
+																								m_name = "Not"
+																								m_type = "Bool"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_outputPins = 
+																						[
+																							{
+																								m_ID = "508885a5-4168-4e00-ada4-40d4828a940d"
+																								m_name = "Result"
+																								m_type = "Bool"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = true
+																							},
+																						]
+																					},
+																				]
+																				m_graphType = "EntryOverrideTree"
+																				m_viewOffset = [ 0.0, 0.0 ]
+																				m_flViewZoom = 1.0
+																				m_connections = 
+																				[
+																					{
+																						m_ID = "5607467c-6543-4b8e-bd65-1c53e1b0f443"
+																						m_fromNodeID = "4f9543b0-449b-4dba-8ba8-dd6a2a1c7090"
+																						m_outputPinID = "44c1ba81-d9c3-4325-8931-31df2349fcf5"
+																						m_toNodeID = "6061966a-bf4c-4016-b7f3-ec41c55125c9"
+																						m_inputPinID = "7623637c-25ea-416e-9add-e697086ec77e"
+																					},
+																					{
+																						m_ID = "ecb454ad-471d-4fdb-a5eb-08e0715cb10f"
+																						m_fromNodeID = "6061966a-bf4c-4016-b7f3-ec41c55125c9"
+																						m_outputPinID = "2f01d86d-14c0-48c5-a0bb-db8bc43d7b1a"
+																						m_toNodeID = "d53a711a-e7fb-4512-be2a-83a1a7dddda6"
+																						m_inputPinID = "b0b88195-ce1e-48b1-be3d-ef45015a2121"
+																					},
+																					{
+																						m_ID = "d362f286-e005-4cc1-a1d6-b6d89ea94f1d"
+																						m_fromNodeID = "6061966a-bf4c-4016-b7f3-ec41c55125c9"
+																						m_outputPinID = "2f01d86d-14c0-48c5-a0bb-db8bc43d7b1a"
+																						m_toNodeID = "4e177f2d-565a-40b3-a0de-fb72edd1ff9a"
+																						m_inputPinID = "81e3d6b4-ec7f-4dee-bf8b-589d00efbf2c"
+																					},
+																					{
+																						m_ID = "8d7c3960-f8e1-49ff-bf9d-1fbe5b65d844"
+																						m_fromNodeID = "4e177f2d-565a-40b3-a0de-fb72edd1ff9a"
+																						m_outputPinID = "508885a5-4168-4e00-ada4-40d4828a940d"
+																						m_toNodeID = "d53a711a-e7fb-4512-be2a-83a1a7dddda6"
+																						m_inputPinID = "657aff7d-084c-4fc3-b25e-a12456a848f4"
+																					},
+																				]
+																			}
+																		},
+																		{
+																			_class = "CNmGraphDocGlobalTransitionConduitNode"
+																			m_ID = "2f8a885c-4108-42ad-9daf-7f09baa16944"
+																			m_name = ""
+																			m_floatingComment = ""
+																			m_position = [ 0.0, 0.0 ]
+																			m_pSecondaryGraph = 
+																			{
+																				_class = "CNmGraphDocFlowGraph"
+																				m_ID = "d5f13d13-1cf9-48bf-a46e-d6b78e755f63"
+																				m_nodes = 
+																				[
+																					{
+																						_class = "CNmGraphDocGlobalTransitionNode"
+																						m_ID = "cb6041a2-4fbe-44a6-af21-5520c84f38f6"
+																						m_name = "Underhand"
+																						m_floatingComment = ""
+																						m_position = [ 0.0, 0.0 ]
+																						m_inputPins = 
+																						[
+																							{
+																								m_ID = "306676a7-f5da-4795-af55-0e355439f57d"
+																								m_name = "Condition"
+																								m_type = "Bool"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "cef3c5da-2f75-4961-a333-f8b650ff2e7b"
+																								m_name = "Duration Override"
+																								m_type = "Float"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "a8a8bb2b-41aa-4d27-81d8-ef3497093ac6"
+																								m_name = "Sync Event Override"
+																								m_type = "Float"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "75f48e3c-60d6-4b60-94c2-38eb6e8ce641"
+																								m_name = "Start Bone Mask"
+																								m_type = "BoneMask"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "3bd8987f-0aaf-4899-b890-f3a5cc6e6445"
+																								m_name = "Target Sync ID"
+																								m_type = "ID"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_outputPins = [  ]
+																						m_resultType = "Special"
+																						m_flDurationSeconds = 0.2
+																						m_bClampDurationToSource = false
+																						m_rootMotionBlend = "Blend"
+																						m_blendWeightEasing = "Linear"
+																						m_flBoneMaskBlendInTimePercentage = 0.33
+																						m_timeMatchMode = "None"
+																						m_flTimeOffset = 0.0
+																						m_bCanBeForced = false
+																						m_stateID = "401066ab-1dba-48d6-b7d0-4ecd9c1f7fe8"
+																					},
+																					{
+																						_class = "CNmGraphDocGlobalTransitionNode"
+																						m_ID = "697be531-36e3-4b7e-a975-70b1f5c9b7b3"
+																						m_name = "Overhand"
+																						m_floatingComment = ""
+																						m_position = [ 0.0, 230.0 ]
+																						m_inputPins = 
+																						[
+																							{
+																								m_ID = "964775b5-d047-4e64-b287-adb8ec83716f"
+																								m_name = "Condition"
+																								m_type = "Bool"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "f80991de-0c3f-4cc7-861e-3ff827ed6986"
+																								m_name = "Duration Override"
+																								m_type = "Float"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "89542505-229e-4e65-85e5-10f3fec311e9"
+																								m_name = "Sync Event Override"
+																								m_type = "Float"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "8bc5ae12-b3c2-4821-8314-ff658b012a10"
+																								m_name = "Start Bone Mask"
+																								m_type = "BoneMask"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																							{
+																								m_ID = "00a36190-c26b-43bd-b8df-ee34075a1f3d"
+																								m_name = "Target Sync ID"
+																								m_type = "ID"
+																								m_bIsDynamicPin = false
+																								m_bAllowMultipleOutConnections = false
+																							},
+																						]
+																						m_outputPins = [  ]
+																						m_resultType = "Special"
+																						m_flDurationSeconds = 0.2
+																						m_bClampDurationToSource = false
+																						m_rootMotionBlend = "Blend"
+																						m_blendWeightEasing = "Linear"
+																						m_flBoneMaskBlendInTimePercentage = 0.33
+																						m_timeMatchMode = "None"
+																						m_flTimeOffset = 0.0
+																						m_bCanBeForced = false
+																						m_stateID = "488ad7ec-0eff-443b-9e39-ea895740dd5b"
+																					},
+																				]
+																				m_graphType = "GlobalTransitionConduit"
+																				m_viewOffset = [ 0.0, 0.0 ]
+																				m_flViewZoom = 1.0
+																				m_connections = [  ]
+																			}
+																		},
+																	]
+																	m_graphType = "StateMachine"
+																	m_viewOffset = [ 0.0, 0.0 ]
+																	m_flViewZoom = 1.0
+																	m_entryStateID = "401066ab-1dba-48d6-b7d0-4ecd9c1f7fe8"
+																}
+															},
+															{
+																_class = "CNmGraphDocPoseResultNode"
+																m_ID = "39117004-0bb5-4d6d-a5dd-768477927994"
+																m_name = ""
+																m_floatingComment = ""
+																m_position = [ 520.0, 0.0 ]
+																m_inputPins = 
+																[
+																	{
+																		m_ID = "201ce790-b6e5-426d-ac1b-79df699170ff"
+																		m_name = "Out"
+																		m_type = "Pose"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_outputPins = [  ]
+																m_resultType = "Pose"
+															},
+														]
+														m_graphType = "BlendTree"
+														m_viewOffset = [ 0.0, 0.0 ]
+														m_flViewZoom = 1.0
+														m_connections = 
+														[
+															{
+																m_ID = "797109d9-c968-4619-913b-c7405ee92fca"
+																m_fromNodeID = "e6570828-111f-4bc0-bae5-2cbe41dd22d9"
+																m_outputPinID = "e808d6b7-9ab8-4355-b2d8-749bd7662bb3"
+																m_toNodeID = "39117004-0bb5-4d6d-a5dd-768477927994"
+																m_inputPinID = "201ce790-b6e5-426d-ac1b-79df699170ff"
+															},
+														]
+													}
+													m_pSecondaryGraph = 
+													{
+														_class = "CNmGraphDocFlowGraph"
+														m_ID = "fc0714b6-219b-44f9-b7bf-83dac54bd76c"
+														m_nodes = 
+														[
+															{
+																_class = "CNmGraphDocStateLayerDataNode"
+																m_ID = "b186ef37-151e-4748-8d4f-dd079a0c9105"
+																m_name = ""
+																m_floatingComment = ""
+																m_position = [ 0.0, 0.0 ]
+																m_inputPins = 
+																[
+																	{
+																		m_ID = "1a1dc76a-48ec-419b-a3d5-ae8e2963cbee"
+																		m_name = "Layer Weight"
+																		m_type = "Float"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "e31127e8-11a2-4b09-93b0-c50b69bfdb2f"
+																		m_name = "Root Motion Weight"
+																		m_type = "Float"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "f981df11-cc3f-4670-8e03-ce7e8952d7e6"
+																		m_name = "Layer Mask"
+																		m_type = "BoneMask"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_outputPins = [  ]
+																m_resultType = "Special"
+															},
+														]
+														m_graphType = "ValueTree"
+														m_viewOffset = [ 0.0, 0.0 ]
+														m_flViewZoom = 1.0
+														m_connections = [  ]
+													}
+													m_type = "StateMachineState"
+													m_cloneSourceStateID = "00000000-0000-0000-0000-000000000000"
+													m_stateEvents = 
+													[
+														{
+															m_ID = "WPN_DISABLE_LEFT_HAND_IK"
+															m_bIsEntry = true
+															m_bIsFullyInState = true
+															m_bIsExit = true
+														},
+													]
+													m_timedStateEvents = [  ]
+													m_events = [  ]
+													m_entryEvents = [  ]
+													m_executeEvents = [  ]
+													m_exitEvents = [  ]
+													m_timeRemainingEvents = [  ]
+													m_timeElapsedEvents = [  ]
+													m_bUseActualElapsedTimeInStateForTimedEvents = false
+												},
+												{
+													_class = "CNmGraphDocStateNode"
+													m_ID = "5fd65313-889e-481b-a6b6-776d08cbc5f7"
+													m_name = "Charge"
+													m_floatingComment = ""
+													m_position = [ 0.0, 0.0 ]
+													m_pChildGraph = 
+													{
+														_class = "CNmGraphDocFlowGraph"
+														m_ID = "8165cbfb-7f9f-4857-8ce7-4de605601699"
+														m_nodes = 
+														[
+															{
+																_class = "CNmGraphDocBlend1DNode"
+																m_ID = "d3d286af-1257-4830-959c-887a064f7233"
+																m_name = "Blend 1D"
+																m_floatingComment = ""
+																m_position = [ 520.0, 140.0 ]
+																m_inputPins = 
+																[
+																	{
+																		m_ID = "7e8824b3-73ff-4ed4-ab2d-c83894721b30"
+																		m_name = "Parameter"
+																		m_type = "Float"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "6cb57f48-f74a-4364-bd70-50dda20c54d5"
+																		m_name = "pullpin (0)"
+																		m_type = "Pose"
+																		m_bIsDynamicPin = true
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "a0474041-41fa-4400-b490-a0b13f7edaa4"
+																		m_name = "pullpin_crouch (1)"
+																		m_type = "Pose"
+																		m_bIsDynamicPin = true
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_outputPins = 
+																[
+																	{
+																		m_ID = "5ce7a1cc-f867-4aae-89d2-d8e34ff72af9"
+																		m_name = "Pose"
+																		m_type = "Pose"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_blendSpace = 
+																{
+																	m_points = 
+																	[
+																		{
+																			m_name = "pullpin"
+																			m_flValue = 0.0
+																			m_pinID = "6cb57f48-f74a-4364-bd70-50dda20c54d5"
+																		},
+																		{
+																			m_name = "pullpin_crouch"
+																			m_flValue = 1.0
+																			m_pinID = "a0474041-41fa-4400-b490-a0b13f7edaa4"
+																		},
+																	]
+																}
+																m_bAllowLooping = false
+															},
+															{
+																_class = "CNmGraphDocFloatParameterReferenceNode"
+																m_ID = "c04bad67-39dd-4bbd-9b30-9fae414b8b3c"
+																m_name = "move_crouch_amount"
+																m_floatingComment = ""
+																m_position = [ 0.0, 0.0 ]
+																m_inputPins = [  ]
+																m_outputPins = 
+																[
+																	{
+																		m_ID = "a418b9f4-e221-4aed-874a-c83ae2b6fffd"
+																		m_name = "Value"
+																		m_type = "Float"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = true
+																	},
+																]
+																m_parameterUUID = "41baed4a-64e5-4fe1-90de-cbd8829364b9"
+																m_parameterValueType = "Float"
+																m_parameterName = "move_crouch_amount"
+																m_parameterGroupName = ""
+															},
+															{
+																_class = "CNmGraphDocClipNode"
+																m_ID = "9b2892e7-996b-498d-a699-160adf975ee5"
+																m_name = "pullpin"
+																m_floatingComment = ""
+																m_position = [ 0.0, 140.0 ]
+																m_inputPins = 
+																[
+																	{
+																		m_ID = "c675cbc7-0f8b-485b-b424-a1e8c965cc39"
+																		m_name = "Play In Reverse"
+																		m_type = "Bool"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "632a8b06-1745-47f0-9337-4b2c6fd0577a"
+																		m_name = "Reset Time"
+																		m_type = "Bool"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_outputPins = 
+																[
+																	{
+																		m_ID = "0bb21475-aee9-41fe-9231-bf287a941db0"
+																		m_name = "Pose"
+																		m_type = "Pose"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_pDefaultVariationData = 
+																{
+																	_class = "CNmGraphDocClipNode::CData"
+																	m_clip = "animation/anims/world/grenade/grenade_molotov/pullpin_molotov.vnmclip"
+																	m_flSpeedMultiplier = 1.0
+																	m_nStartSyncEventOffset = 0
+																}
+																m_overrides = [  ]
+																m_defaultResourceName = ""
+																m_bSampleRootMotion = true
+																m_bAllowLooping = false
+																m_graphEvents = [  ]
+															},
+															{
+																_class = "CNmGraphDocClipNode"
+																m_ID = "9ad12afc-0fc0-48ee-bb32-3183225be5ff"
+																m_name = "pullpin_crouch"
+																m_floatingComment = ""
+																m_position = [ 0.0, 280.0 ]
+																m_inputPins = 
+																[
+																	{
+																		m_ID = "e380d3af-25f9-42b6-9f73-b2187a0644fb"
+																		m_name = "Play In Reverse"
+																		m_type = "Bool"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "2a4c7632-9bdd-4e2f-8105-31d4a0744ea8"
+																		m_name = "Reset Time"
+																		m_type = "Bool"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_outputPins = 
+																[
+																	{
+																		m_ID = "e92a639c-c7ae-40a3-b8a8-70877c25499a"
+																		m_name = "Pose"
+																		m_type = "Pose"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_pDefaultVariationData = 
+																{
+																	_class = "CNmGraphDocClipNode::CData"
+																	m_clip = "animation/anims/world/grenade/grenade_molotov/pullpin_crouch_molotov.vnmclip"
+																	m_flSpeedMultiplier = 1.0
+																	m_nStartSyncEventOffset = 0
+																}
+																m_overrides = [  ]
+																m_defaultResourceName = ""
+																m_bSampleRootMotion = true
+																m_bAllowLooping = false
+																m_graphEvents = [  ]
+															},
+															{
+																_class = "CNmGraphDocPoseResultNode"
+																m_ID = "ff53b1bd-a58c-48f2-bd63-49c401697080"
+																m_name = ""
+																m_floatingComment = ""
+																m_position = [ 1040.0, 140.0 ]
+																m_inputPins = 
+																[
+																	{
+																		m_ID = "59282581-b9f7-4aa0-9fb2-a72cfd9eb2aa"
+																		m_name = "Out"
+																		m_type = "Pose"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_outputPins = [  ]
+																m_resultType = "Pose"
+															},
+														]
+														m_graphType = "BlendTree"
+														m_viewOffset = [ 0.0, 0.0 ]
+														m_flViewZoom = 1.0
+														m_connections = 
+														[
+															{
+																m_ID = "f4b01899-9dc0-4097-b016-afa02cd7aaa5"
+																m_fromNodeID = "c04bad67-39dd-4bbd-9b30-9fae414b8b3c"
+																m_outputPinID = "a418b9f4-e221-4aed-874a-c83ae2b6fffd"
+																m_toNodeID = "d3d286af-1257-4830-959c-887a064f7233"
+																m_inputPinID = "7e8824b3-73ff-4ed4-ab2d-c83894721b30"
+															},
+															{
+																m_ID = "e7668fe8-ab63-4990-afea-6e13dc04aa3e"
+																m_fromNodeID = "9b2892e7-996b-498d-a699-160adf975ee5"
+																m_outputPinID = "0bb21475-aee9-41fe-9231-bf287a941db0"
+																m_toNodeID = "d3d286af-1257-4830-959c-887a064f7233"
+																m_inputPinID = "6cb57f48-f74a-4364-bd70-50dda20c54d5"
+															},
+															{
+																m_ID = "4c5c0e66-0cc0-401b-98a4-dd850dd9a7c7"
+																m_fromNodeID = "9ad12afc-0fc0-48ee-bb32-3183225be5ff"
+																m_outputPinID = "e92a639c-c7ae-40a3-b8a8-70877c25499a"
+																m_toNodeID = "d3d286af-1257-4830-959c-887a064f7233"
+																m_inputPinID = "a0474041-41fa-4400-b490-a0b13f7edaa4"
+															},
+															{
+																m_ID = "bd6b1e1f-834e-4080-9431-5db242196f1d"
+																m_fromNodeID = "d3d286af-1257-4830-959c-887a064f7233"
+																m_outputPinID = "5ce7a1cc-f867-4aae-89d2-d8e34ff72af9"
+																m_toNodeID = "ff53b1bd-a58c-48f2-bd63-49c401697080"
+																m_inputPinID = "59282581-b9f7-4aa0-9fb2-a72cfd9eb2aa"
+															},
+														]
+													}
+													m_pSecondaryGraph = 
+													{
+														_class = "CNmGraphDocFlowGraph"
+														m_ID = "4f89cace-cd54-49e2-844d-69291d954f86"
+														m_nodes = 
+														[
+															{
+																_class = "CNmGraphDocStateLayerDataNode"
+																m_ID = "5ef81960-a693-43cf-947a-f69117bd2ac7"
+																m_name = ""
+																m_floatingComment = ""
+																m_position = [ 0.0, 0.0 ]
+																m_inputPins = 
+																[
+																	{
+																		m_ID = "78c61f5c-b71a-463b-bc78-ae3d1abb98d5"
+																		m_name = "Layer Weight"
+																		m_type = "Float"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "8b2783d3-05c0-46ed-a7aa-cc06aaf834ca"
+																		m_name = "Root Motion Weight"
+																		m_type = "Float"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "1db45e0c-2a61-4ba0-b8c8-c26293fa04dd"
+																		m_name = "Layer Mask"
+																		m_type = "BoneMask"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_outputPins = [  ]
+																m_resultType = "Special"
+															},
+														]
+														m_graphType = "ValueTree"
+														m_viewOffset = [ 0.0, 0.0 ]
+														m_flViewZoom = 1.0
+														m_connections = [  ]
+													}
+													m_type = "BlendTreeState"
+													m_cloneSourceStateID = "00000000-0000-0000-0000-000000000000"
+													m_stateEvents = [  ]
+													m_timedStateEvents = [  ]
+													m_events = [  ]
+													m_entryEvents = [  ]
+													m_executeEvents = [  ]
+													m_exitEvents = [  ]
+													m_timeRemainingEvents = [  ]
+													m_timeElapsedEvents = [  ]
+													m_bUseActualElapsedTimeInStateForTimedEvents = false
+												},
+												{
+													_class = "CNmGraphDocEntryStateOverrideConduitNode"
+													m_ID = "6a120c28-5111-4e8a-943d-5331904e8261"
+													m_name = ""
+													m_floatingComment = ""
+													m_position = [ 0.0, 0.0 ]
+													m_pSecondaryGraph = 
+													{
+														_class = "CNmGraphDocFlowGraph"
+														m_ID = "4de7a4a0-8259-43c3-ac35-779efc9824b3"
+														m_nodes = 
+														[
+															{
+																_class = "CNmGraphDocEntryStateOverrideConditionsNode"
+																m_ID = "7f3fad6c-2231-4d5d-bd6f-ea328da829b1"
+																m_name = ""
+																m_floatingComment = ""
+																m_position = [ 1040.0, 69.726562 ]
+																m_inputPins = 
+																[
+																	{
+																		m_ID = "6b8d94d1-3645-4463-89d7-a9648bbf4438"
+																		m_name = "Throw"
+																		m_type = "Bool"
+																		m_bIsDynamicPin = true
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "aabcd2ec-3383-4f51-a56e-cc1201da45e0"
+																		m_name = "Charge"
+																		m_type = "Bool"
+																		m_bIsDynamicPin = true
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_outputPins = [  ]
+																m_resultType = "Special"
+																m_pinToStateMapping = 
+																[
+																	"13b61ca3-dfd4-423a-8519-92e068ca54b4",
+																	"5fd65313-889e-481b-a6b6-776d08cbc5f7",
+																]
+															},
+															{
+																_class = "CNmGraphDocIDComparisonNode"
+																m_ID = "4f5a0954-af9d-4c4d-a68f-d48e9a012853"
+																m_name = "ID Comparison"
+																m_floatingComment = ""
+																m_position = [ 520.0, 0.0 ]
+																m_inputPins = 
+																[
+																	{
+																		m_ID = "3e2051c9-678a-44ae-b170-a6106b8d57a7"
+																		m_name = "ID"
+																		m_type = "ID"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_outputPins = 
+																[
+																	{
+																		m_ID = "b0dec9bb-268d-4c35-ac7a-b17f72073347"
+																		m_name = "Result"
+																		m_type = "Bool"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = true
+																	},
+																]
+																m_comparison = "Matches"
+																m_values = 
+																[
+																	"attack_grenade_throw",
+																]
+															},
+															{
+																_class = "CNmGraphDocIDParameterReferenceNode"
+																m_ID = "6a187b77-bfaa-43e0-8ea4-49be14403e09"
+																m_name = "attack_type"
+																m_floatingComment = ""
+																m_position = [ 0.0, 70.0 ]
+																m_inputPins = [  ]
+																m_outputPins = 
+																[
+																	{
+																		m_ID = "89dc69b0-89f1-447c-b893-d86d4525db05"
+																		m_name = "Value"
+																		m_type = "ID"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = true
+																	},
+																]
+																m_parameterUUID = "2dfdc1ef-1be8-436b-b483-519005199c3a"
+																m_parameterValueType = "ID"
+																m_parameterName = "attack_type"
+																m_parameterGroupName = ""
+															},
+															{
+																_class = "CNmGraphDocIDComparisonNode"
+																m_ID = "458be746-d3ae-42e8-95c4-0714a8287a82"
+																m_name = "ID Comparison"
+																m_floatingComment = ""
+																m_position = [ 520.0, 140.0 ]
+																m_inputPins = 
+																[
+																	{
+																		m_ID = "127d89da-c9e9-4ef2-8c96-4808ee9d6e65"
+																		m_name = "ID"
+																		m_type = "ID"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_outputPins = 
+																[
+																	{
+																		m_ID = "9b9a3580-e8a3-457a-9b04-ec2b65fbf2b3"
+																		m_name = "Result"
+																		m_type = "Bool"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = true
+																	},
+																]
+																m_comparison = "Matches"
+																m_values = 
+																[
+																	"attack_grenade_charge",
+																	"attack_grenade_ready",
+																]
+															},
+														]
+														m_graphType = "EntryOverrideTree"
+														m_viewOffset = [ 0.0, 0.0 ]
+														m_flViewZoom = 1.0
+														m_connections = 
+														[
+															{
+																m_ID = "2ea860b4-58ea-4006-939b-b6beda9c64cc"
+																m_fromNodeID = "6a187b77-bfaa-43e0-8ea4-49be14403e09"
+																m_outputPinID = "89dc69b0-89f1-447c-b893-d86d4525db05"
+																m_toNodeID = "4f5a0954-af9d-4c4d-a68f-d48e9a012853"
+																m_inputPinID = "3e2051c9-678a-44ae-b170-a6106b8d57a7"
+															},
+															{
+																m_ID = "d6d72b66-b232-428a-9ca3-54c706eb2877"
+																m_fromNodeID = "4f5a0954-af9d-4c4d-a68f-d48e9a012853"
+																m_outputPinID = "b0dec9bb-268d-4c35-ac7a-b17f72073347"
+																m_toNodeID = "7f3fad6c-2231-4d5d-bd6f-ea328da829b1"
+																m_inputPinID = "6b8d94d1-3645-4463-89d7-a9648bbf4438"
+															},
+															{
+																m_ID = "d3a980c6-128f-4920-903b-2a0471d987dc"
+																m_fromNodeID = "6a187b77-bfaa-43e0-8ea4-49be14403e09"
+																m_outputPinID = "89dc69b0-89f1-447c-b893-d86d4525db05"
+																m_toNodeID = "458be746-d3ae-42e8-95c4-0714a8287a82"
+																m_inputPinID = "127d89da-c9e9-4ef2-8c96-4808ee9d6e65"
+															},
+															{
+																m_ID = "3b7eb323-0d5e-4ce0-a499-4215ac4ef04c"
+																m_fromNodeID = "458be746-d3ae-42e8-95c4-0714a8287a82"
+																m_outputPinID = "9b9a3580-e8a3-457a-9b04-ec2b65fbf2b3"
+																m_toNodeID = "7f3fad6c-2231-4d5d-bd6f-ea328da829b1"
+																m_inputPinID = "aabcd2ec-3383-4f51-a56e-cc1201da45e0"
+															},
+														]
+													}
+												},
+												{
+													_class = "CNmGraphDocGlobalTransitionConduitNode"
+													m_ID = "288be3e2-7037-4016-9434-2ca534331ac0"
+													m_name = ""
+													m_floatingComment = ""
+													m_position = [ 0.0, 0.0 ]
+													m_pSecondaryGraph = 
+													{
+														_class = "CNmGraphDocFlowGraph"
+														m_ID = "97a764f2-0196-432f-963a-3a4272b21374"
+														m_nodes = 
+														[
+															{
+																_class = "CNmGraphDocGlobalTransitionNode"
+																m_ID = "d6a54102-74b5-4dd6-8fc9-0ed1dbcae403"
+																m_name = "Throw"
+																m_floatingComment = ""
+																m_position = [ 1040.0, 0.0 ]
+																m_inputPins = 
+																[
+																	{
+																		m_ID = "28f87f8d-4c6e-451b-9d6b-79fd4b9f7d17"
+																		m_name = "Condition"
+																		m_type = "Bool"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "b6948998-878a-4887-93c2-53fedbdc753a"
+																		m_name = "Duration Override"
+																		m_type = "Float"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "cb37e1df-4415-41cc-a552-8b8547fa01f2"
+																		m_name = "Sync Event Override"
+																		m_type = "Float"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "8a782eff-ee97-48f0-b0da-4e3b4ceb4647"
+																		m_name = "Start Bone Mask"
+																		m_type = "BoneMask"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "73ceed0f-470b-420d-8095-678e29fcdd47"
+																		m_name = "Target Sync ID"
+																		m_type = "ID"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_outputPins = [  ]
+																m_resultType = "Special"
+																m_flDurationSeconds = 0.1
+																m_bClampDurationToSource = false
+																m_rootMotionBlend = "Blend"
+																m_blendWeightEasing = "Linear"
+																m_flBoneMaskBlendInTimePercentage = 0.33
+																m_timeMatchMode = "None"
+																m_flTimeOffset = 0.0
+																m_bCanBeForced = false
+																m_stateID = "13b61ca3-dfd4-423a-8519-92e068ca54b4"
+															},
+															{
+																_class = "CNmGraphDocIDComparisonNode"
+																m_ID = "e2514139-4b48-4ff9-98d8-d73b60e27c08"
+																m_name = "ID Comparison"
+																m_floatingComment = ""
+																m_position = [ 520.0, 0.0 ]
+																m_inputPins = 
+																[
+																	{
+																		m_ID = "815acbf8-bd5d-44ee-976e-efe790822891"
+																		m_name = "ID"
+																		m_type = "ID"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_outputPins = 
+																[
+																	{
+																		m_ID = "4a29d887-dfde-4ee8-94c6-afcf3a2f3e93"
+																		m_name = "Result"
+																		m_type = "Bool"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = true
+																	},
+																]
+																m_comparison = "Matches"
+																m_values = 
+																[
+																	"attack_grenade_throw",
+																]
+															},
+															{
+																_class = "CNmGraphDocIDParameterReferenceNode"
+																m_ID = "8503f7a6-685b-4fd8-b198-e6b916a58d19"
+																m_name = "attack_type"
+																m_floatingComment = ""
+																m_position = [ 0.0, 70.0 ]
+																m_inputPins = [  ]
+																m_outputPins = 
+																[
+																	{
+																		m_ID = "9914393c-45ef-4db7-bccd-e41036660ea5"
+																		m_name = "Value"
+																		m_type = "ID"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = true
+																	},
+																]
+																m_parameterUUID = "2dfdc1ef-1be8-436b-b483-519005199c3a"
+																m_parameterValueType = "ID"
+																m_parameterName = "attack_type"
+																m_parameterGroupName = ""
+															},
+															{
+																_class = "CNmGraphDocGlobalTransitionNode"
+																m_ID = "c0fc772b-c4ea-4820-b05c-465fa7c9cd61"
+																m_name = "Charge"
+																m_floatingComment = ""
+																m_position = [ 1040.0, 140.0 ]
+																m_inputPins = 
+																[
+																	{
+																		m_ID = "84906aae-e033-417f-b954-dea4babde70b"
+																		m_name = "Condition"
+																		m_type = "Bool"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "9154a2a0-33cc-4f75-8289-6f874c59381a"
+																		m_name = "Duration Override"
+																		m_type = "Float"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "26d1774f-9a26-446c-9032-4e906f54ac00"
+																		m_name = "Sync Event Override"
+																		m_type = "Float"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "b122ba25-3e90-4715-9287-daf007711279"
+																		m_name = "Start Bone Mask"
+																		m_type = "BoneMask"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																	{
+																		m_ID = "88bcf0d9-4033-4d08-b702-6aa95952884d"
+																		m_name = "Target Sync ID"
+																		m_type = "ID"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_outputPins = [  ]
+																m_resultType = "Special"
+																m_flDurationSeconds = 0.1
+																m_bClampDurationToSource = false
+																m_rootMotionBlend = "Blend"
+																m_blendWeightEasing = "Linear"
+																m_flBoneMaskBlendInTimePercentage = 0.33
+																m_timeMatchMode = "None"
+																m_flTimeOffset = 0.0
+																m_bCanBeForced = false
+																m_stateID = "5fd65313-889e-481b-a6b6-776d08cbc5f7"
+															},
+															{
+																_class = "CNmGraphDocIDComparisonNode"
+																m_ID = "cc41614a-9835-4e3c-9540-933f0dd8cf6b"
+																m_name = "ID Comparison"
+																m_floatingComment = ""
+																m_position = [ 520.0, 140.0 ]
+																m_inputPins = 
+																[
+																	{
+																		m_ID = "2221d75e-2713-451d-b82e-01f041cd70a1"
+																		m_name = "ID"
+																		m_type = "ID"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = false
+																	},
+																]
+																m_outputPins = 
+																[
+																	{
+																		m_ID = "340b2958-34c7-4300-b8c1-2b020f535cc9"
+																		m_name = "Result"
+																		m_type = "Bool"
+																		m_bIsDynamicPin = false
+																		m_bAllowMultipleOutConnections = true
+																	},
+																]
+																m_comparison = "Matches"
+																m_values = 
+																[
+																	"attack_grenade_charge",
+																	"attack_grenade_ready",
+																]
+															},
+														]
+														m_graphType = "GlobalTransitionConduit"
+														m_viewOffset = [ 0.0, 0.0 ]
+														m_flViewZoom = 1.0
+														m_connections = 
+														[
+															{
+																m_ID = "d64a757a-f094-46df-b8f3-b3ff8139ce85"
+																m_fromNodeID = "8503f7a6-685b-4fd8-b198-e6b916a58d19"
+																m_outputPinID = "9914393c-45ef-4db7-bccd-e41036660ea5"
+																m_toNodeID = "e2514139-4b48-4ff9-98d8-d73b60e27c08"
+																m_inputPinID = "815acbf8-bd5d-44ee-976e-efe790822891"
+															},
+															{
+																m_ID = "fd67dd45-e834-46ed-ae03-032392c9468d"
+																m_fromNodeID = "e2514139-4b48-4ff9-98d8-d73b60e27c08"
+																m_outputPinID = "4a29d887-dfde-4ee8-94c6-afcf3a2f3e93"
+																m_toNodeID = "d6a54102-74b5-4dd6-8fc9-0ed1dbcae403"
+																m_inputPinID = "28f87f8d-4c6e-451b-9d6b-79fd4b9f7d17"
+															},
+															{
+																m_ID = "68e11249-acf2-4390-9ac1-fe7baa99a01d"
+																m_fromNodeID = "8503f7a6-685b-4fd8-b198-e6b916a58d19"
+																m_outputPinID = "9914393c-45ef-4db7-bccd-e41036660ea5"
+																m_toNodeID = "cc41614a-9835-4e3c-9540-933f0dd8cf6b"
+																m_inputPinID = "2221d75e-2713-451d-b82e-01f041cd70a1"
+															},
+															{
+																m_ID = "866db257-347a-4c61-8468-d2645c74e592"
+																m_fromNodeID = "cc41614a-9835-4e3c-9540-933f0dd8cf6b"
+																m_outputPinID = "340b2958-34c7-4300-b8c1-2b020f535cc9"
+																m_toNodeID = "c0fc772b-c4ea-4820-b05c-465fa7c9cd61"
+																m_inputPinID = "84906aae-e033-417f-b954-dea4babde70b"
+															},
+														]
+													}
+												},
+											]
+											m_graphType = "StateMachine"
+											m_viewOffset = [ 0.0, 0.0 ]
+											m_flViewZoom = 1.0
+											m_entryStateID = "13b61ca3-dfd4-423a-8519-92e068ca54b4"
+										}
+									},
+									{
+										_class = "CNmGraphDocPoseResultNode"
+										m_ID = "495344e5-7506-4f8d-9716-a4e6d4629670"
+										m_name = ""
+										m_floatingComment = ""
+										m_position = [ 520.0, 0.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "6ba0fc04-763a-485f-bdcd-0038ee1a5fee"
+												m_name = "Out"
+												m_type = "Pose"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = [  ]
+										m_resultType = "Pose"
+									},
+								]
+								m_graphType = "BlendTree"
+								m_viewOffset = [ 0.0, 0.0 ]
+								m_flViewZoom = 1.0
+								m_connections = 
+								[
+									{
+										m_ID = "611218ed-5a55-4d44-978e-755dc8d73b76"
+										m_fromNodeID = "5a23e950-6fff-4848-9cef-5c2c95561909"
+										m_outputPinID = "01b4b94f-d3bd-47f8-b5a8-269581c1fd0d"
+										m_toNodeID = "495344e5-7506-4f8d-9716-a4e6d4629670"
+										m_inputPinID = "6ba0fc04-763a-485f-bdcd-0038ee1a5fee"
+									},
+								]
+							}
+							m_pSecondaryGraph = 
+							{
+								_class = "CNmGraphDocFlowGraph"
+								m_ID = "d1cec44f-e1af-4353-bafe-2f88bb83744a"
+								m_nodes = 
+								[
+									{
+										_class = "CNmGraphDocStateLayerDataNode"
+										m_ID = "bdf20f47-b3b4-480b-a0ec-bb99bf3af316"
+										m_name = ""
+										m_floatingComment = ""
+										m_position = [ 0.0, 0.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "16b4f709-6534-408a-9e19-6ba42eeab42d"
+												m_name = "Layer Weight"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "242d6e9e-eaea-422c-88bd-2986a1d17844"
+												m_name = "Root Motion Weight"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "01762910-d53d-49f1-b5f8-cedf831d224d"
+												m_name = "Layer Mask"
+												m_type = "BoneMask"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = [  ]
+										m_resultType = "Special"
+									},
+								]
+								m_graphType = "ValueTree"
+								m_viewOffset = [ 0.0, 0.0 ]
+								m_flViewZoom = 1.0
+								m_connections = [  ]
+							}
+							m_type = "StateMachineState"
+							m_cloneSourceStateID = "00000000-0000-0000-0000-000000000000"
+							m_stateEvents = [  ]
+							m_timedStateEvents = [  ]
+							m_events = [  ]
+							m_entryEvents = [  ]
+							m_executeEvents = [  ]
+							m_exitEvents = [  ]
+							m_timeRemainingEvents = [  ]
+							m_timeElapsedEvents = [  ]
+							m_bUseActualElapsedTimeInStateForTimedEvents = false
+						},
+						{
+							_class = "CNmGraphDocStateNode"
+							m_ID = "a6fe8b82-0516-437b-948e-71cecec1825d"
+							m_name = "Off"
+							m_floatingComment = ""
+							m_position = [ 0.0, 0.0 ]
+							m_pSecondaryGraph = 
+							{
+								_class = "CNmGraphDocFlowGraph"
+								m_ID = "046868d3-8ecb-4f9d-9c78-d3e970fd4daf"
+								m_nodes = 
+								[
+									{
+										_class = "CNmGraphDocStateLayerDataNode"
+										m_ID = "25a57c79-a7fa-4f4f-b52e-418e93334bf8"
+										m_name = ""
+										m_floatingComment = ""
+										m_position = [ 0.0, 0.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "83575124-093d-4bef-9227-005e97a32ebb"
+												m_name = "Layer Weight"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "b4906d8e-24f1-4f0a-830a-7131ce639353"
+												m_name = "Root Motion Weight"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "40063d06-3bed-4a32-a80f-bf7a2c3d5ed4"
+												m_name = "Layer Mask"
+												m_type = "BoneMask"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = [  ]
+										m_resultType = "Special"
+									},
+								]
+								m_graphType = "ValueTree"
+								m_viewOffset = [ 0.0, 0.0 ]
+								m_flViewZoom = 1.0
+								m_connections = [  ]
+							}
+							m_type = "OffState"
+							m_cloneSourceStateID = "00000000-0000-0000-0000-000000000000"
+							m_stateEvents = [  ]
+							m_timedStateEvents = [  ]
+							m_events = [  ]
+							m_entryEvents = [  ]
+							m_executeEvents = [  ]
+							m_exitEvents = [  ]
+							m_timeRemainingEvents = [  ]
+							m_timeElapsedEvents = [  ]
+							m_bUseActualElapsedTimeInStateForTimedEvents = false
+						},
+						{
+							_class = "CNmGraphDocStateNode"
+							m_ID = "768aa95a-2227-46c0-a7a9-42651d6f1d74"
+							m_name = "Deploy0"
+							m_floatingComment = ""
+							m_position = [ 0.0, 0.0 ]
+							m_pChildGraph = 
+							{
+								_class = "CNmGraphDocFlowGraph"
+								m_ID = "e02f77c6-a72d-4325-b24c-95a85ea65f02"
+								m_nodes = 
+								[
+									{
+										_class = "CNmGraphDocBlend1DNode"
+										m_ID = "631455ff-5335-48a0-9119-38b35970f6b8"
+										m_name = "Blend 1D"
+										m_floatingComment = ""
+										m_position = [ 520.0, 140.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "8d6b2d2f-4794-4c46-bb49-4efed8d118e7"
+												m_name = "Parameter"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "15c2acff-ceea-434c-a33e-89a0a99cc386"
+												m_name = "deploy (0)"
+												m_type = "Pose"
+												m_bIsDynamicPin = true
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "1f0277b8-d372-48a4-8338-0d8ea85569f8"
+												m_name = "deploy_crouch (1)"
+												m_type = "Pose"
+												m_bIsDynamicPin = true
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "b472fc12-6614-4d16-b141-3eaad8f7bb2f"
+												m_name = "Pose"
+												m_type = "Pose"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_blendSpace = 
+										{
+											m_points = 
+											[
+												{
+													m_name = "deploy"
+													m_flValue = 0.0
+													m_pinID = "15c2acff-ceea-434c-a33e-89a0a99cc386"
+												},
+												{
+													m_name = "deploy_crouch"
+													m_flValue = 1.0
+													m_pinID = "1f0277b8-d372-48a4-8338-0d8ea85569f8"
+												},
+											]
+										}
+										m_bAllowLooping = false
+									},
+									{
+										_class = "CNmGraphDocFloatParameterReferenceNode"
+										m_ID = "c7ac2053-29a3-4951-8d52-54d40196bd58"
+										m_name = "move_crouch_amount"
+										m_floatingComment = ""
+										m_position = [ 0.0, 0.0 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "1f408c58-bb64-49e0-9432-8b53d22b3b50"
+												m_name = "Value"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "41baed4a-64e5-4fe1-90de-cbd8829364b9"
+										m_parameterValueType = "Float"
+										m_parameterName = "move_crouch_amount"
+										m_parameterGroupName = ""
+									},
+									{
+										_class = "CNmGraphDocClipNode"
+										m_ID = "d5543c37-1514-4192-a2fe-6447a28c6ef2"
+										m_name = "deploy"
+										m_floatingComment = ""
+										m_position = [ 0.0, 140.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "ffc3be34-b833-48d7-a5ae-25d983277eb1"
+												m_name = "Play In Reverse"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "8af91aab-32e7-46dc-88ba-bec260a0e098"
+												m_name = "Reset Time"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "d4bef426-6dbd-4dad-9a08-8742da410b2a"
+												m_name = "Pose"
+												m_type = "Pose"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_pDefaultVariationData = 
+										{
+											_class = "CNmGraphDocClipNode::CData"
+											m_clip = "animation/anims/world/grenade/grenade_molotov/draw_molotov.vnmclip"
+											m_flSpeedMultiplier = 1.0
+											m_nStartSyncEventOffset = 0
+										}
+										m_overrides = [  ]
+										m_defaultResourceName = ""
+										m_bSampleRootMotion = true
+										m_bAllowLooping = false
+										m_graphEvents = [  ]
+									},
+									{
+										_class = "CNmGraphDocClipNode"
+										m_ID = "22a96c97-a424-427e-846e-64a081ab365b"
+										m_name = "deploy_crouch"
+										m_floatingComment = ""
+										m_position = [ 0.0, 280.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "b1db00b9-04c1-4c30-a64c-9108a8c2cb03"
+												m_name = "Play In Reverse"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "41b916ab-ecbc-4902-8a6b-7330065dd2d2"
+												m_name = "Reset Time"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "b6ffdfec-53e5-413f-b9b6-c736ce085d0b"
+												m_name = "Pose"
+												m_type = "Pose"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_pDefaultVariationData = 
+										{
+											_class = "CNmGraphDocClipNode::CData"
+											m_clip = "animation/anims/world/grenade/grenade_molotov/draw_crouch_molotov.vnmclip"
+											m_flSpeedMultiplier = 1.0
+											m_nStartSyncEventOffset = 0
+										}
+										m_overrides = [  ]
+										m_defaultResourceName = ""
+										m_bSampleRootMotion = true
+										m_bAllowLooping = false
+										m_graphEvents = [  ]
+									},
+									{
+										_class = "CNmGraphDocPoseResultNode"
+										m_ID = "1ecb83a1-701d-41ba-bc42-f6f428f683b5"
+										m_name = ""
+										m_floatingComment = ""
+										m_position = [ 1040.0, 140.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "e7a1a20c-60d1-425f-8d2f-6dc6452749bf"
+												m_name = "Out"
+												m_type = "Pose"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = [  ]
+										m_resultType = "Pose"
+									},
+								]
+								m_graphType = "BlendTree"
+								m_viewOffset = [ 0.0, 0.0 ]
+								m_flViewZoom = 1.0
+								m_connections = 
+								[
+									{
+										m_ID = "a92e4117-a144-4936-9a53-a24aafbbc991"
+										m_fromNodeID = "c7ac2053-29a3-4951-8d52-54d40196bd58"
+										m_outputPinID = "1f408c58-bb64-49e0-9432-8b53d22b3b50"
+										m_toNodeID = "631455ff-5335-48a0-9119-38b35970f6b8"
+										m_inputPinID = "8d6b2d2f-4794-4c46-bb49-4efed8d118e7"
+									},
+									{
+										m_ID = "70b8870e-433d-49f6-9ee0-1258151aac7d"
+										m_fromNodeID = "d5543c37-1514-4192-a2fe-6447a28c6ef2"
+										m_outputPinID = "d4bef426-6dbd-4dad-9a08-8742da410b2a"
+										m_toNodeID = "631455ff-5335-48a0-9119-38b35970f6b8"
+										m_inputPinID = "15c2acff-ceea-434c-a33e-89a0a99cc386"
+									},
+									{
+										m_ID = "d8c8a7cc-253a-430c-a170-1b559172db7a"
+										m_fromNodeID = "22a96c97-a424-427e-846e-64a081ab365b"
+										m_outputPinID = "b6ffdfec-53e5-413f-b9b6-c736ce085d0b"
+										m_toNodeID = "631455ff-5335-48a0-9119-38b35970f6b8"
+										m_inputPinID = "1f0277b8-d372-48a4-8338-0d8ea85569f8"
+									},
+									{
+										m_ID = "4f79d378-98b9-44e0-b3c4-2e9414be0cfb"
+										m_fromNodeID = "631455ff-5335-48a0-9119-38b35970f6b8"
+										m_outputPinID = "b472fc12-6614-4d16-b141-3eaad8f7bb2f"
+										m_toNodeID = "1ecb83a1-701d-41ba-bc42-f6f428f683b5"
+										m_inputPinID = "e7a1a20c-60d1-425f-8d2f-6dc6452749bf"
+									},
+								]
+							}
+							m_pSecondaryGraph = 
+							{
+								_class = "CNmGraphDocFlowGraph"
+								m_ID = "f94c76fc-686b-49fb-8bb3-34aa3cc8e676"
+								m_nodes = 
+								[
+									{
+										_class = "CNmGraphDocStateLayerDataNode"
+										m_ID = "dbc42bcb-dfc8-4b04-b0e3-4dc4a0970107"
+										m_name = ""
+										m_floatingComment = ""
+										m_position = [ 0.0, 0.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "8bb29895-8f98-4f6a-84b7-31b79624b3ab"
+												m_name = "Layer Weight"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "3a1d18b4-eb04-4bd8-ac26-15e8d6832642"
+												m_name = "Root Motion Weight"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "25fa34ed-6f69-47ba-ac62-b77ef12d8ff6"
+												m_name = "Layer Mask"
+												m_type = "BoneMask"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = [  ]
+										m_resultType = "Special"
+									},
+								]
+								m_graphType = "ValueTree"
+								m_viewOffset = [ 0.0, 0.0 ]
+								m_flViewZoom = 1.0
+								m_connections = [  ]
+							}
+							m_type = "BlendTreeState"
+							m_cloneSourceStateID = "00000000-0000-0000-0000-000000000000"
+							m_stateEvents = [  ]
+							m_timedStateEvents = 
+							[
+								{
+									m_ID = "WPN_DISABLE_HAND_IK"
+									m_type = "TimeElapsed"
+									m_comparisonOperator = "LessThanEqual"
+									m_flTimeValueSeconds = 0.3
+								},
+							]
+							m_events = [  ]
+							m_entryEvents = [  ]
+							m_executeEvents = [  ]
+							m_exitEvents = [  ]
+							m_timeRemainingEvents = [  ]
+							m_timeElapsedEvents = [  ]
+							m_bUseActualElapsedTimeInStateForTimedEvents = false
+						},
+						{
+							_class = "CNmGraphDocEntryStateOverrideConduitNode"
+							m_ID = "ae1151ae-958f-44db-b781-cbb8c47da6aa"
+							m_name = ""
+							m_floatingComment = ""
+							m_position = [ 0.0, 0.0 ]
+							m_pSecondaryGraph = 
+							{
+								_class = "CNmGraphDocFlowGraph"
+								m_ID = "3b78ec8e-d012-401e-b3e6-1146c43a155b"
+								m_nodes = 
+								[
+									{
+										_class = "CNmGraphDocEntryStateOverrideConditionsNode"
+										m_ID = "aa9782ba-565b-41ae-854e-aeea0882f548"
+										m_name = ""
+										m_floatingComment = ""
+										m_position = [ 2080.0, 218.224213 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "237c1bb6-8e96-4ee8-9a3e-72b0d081e196"
+												m_name = "Deploy"
+												m_type = "Bool"
+												m_bIsDynamicPin = true
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "dc520e67-d6e1-4352-8ea3-84191ff1a5aa"
+												m_name = "Attack"
+												m_type = "Bool"
+												m_bIsDynamicPin = true
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "45c78f3a-5ee7-462c-8219-693c18d5607f"
+												m_name = "Off"
+												m_type = "Bool"
+												m_bIsDynamicPin = true
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "484e036c-e45c-4122-88fb-50fab6a74b72"
+												m_name = "Deploy0"
+												m_type = "Bool"
+												m_bIsDynamicPin = true
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = [  ]
+										m_resultType = "Special"
+										m_pinToStateMapping = 
+										[
+											"b91e8dc5-bcf7-4e35-b3ea-21d662d01cef",
+											"fef1bd75-698d-4376-b0a9-39d31d9a9b38",
+											"a6fe8b82-0516-437b-948e-71cecec1825d",
+											"768aa95a-2227-46c0-a7a9-42651d6f1d74",
+										]
+									},
+									{
+										_class = "CNmGraphDocAndNode"
+										m_ID = "47d1184c-483b-4782-b096-ce7538027a0e"
+										m_name = "And"
+										m_floatingComment = ""
+										m_position = [ 1560.0, 363.516327 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "c90d7dd8-e0f5-43a3-868a-ed81f7f23421"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "3feac06b-c239-46a9-97e4-be55ce5151d0"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "aed645c8-f049-46e4-a369-9f9ac6a01423"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+									},
+									{
+										_class = "CNmGraphDocIDComparisonNode"
+										m_ID = "0a50e28b-4765-4cf7-9dfa-56c8f4eec5c8"
+										m_name = "Variation ID Comparison"
+										m_floatingComment = ""
+										m_position = [ 1040.0, 280.000031 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "3ae4f21b-c0f9-4003-ba73-3b72db9f0a08"
+												m_name = "ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "30603b8a-9dd1-4ce3-8f6d-380134899e49"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_comparison = "Matches"
+										m_values = 
+										[
+											"weapon_molotov",
+										]
+									},
+									{
+										_class = "CNmGraphDocIDParameterReferenceNode"
+										m_ID = "876bec20-43a3-4fd1-b0d8-f2abf8a505ed"
+										m_name = "weapon_type"
+										m_floatingComment = ""
+										m_position = [ 520.0, 218.299255 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "1d43b93f-de63-4aa2-a671-ca855a9a05fd"
+												m_name = "Value"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "4644afc9-b2cb-4642-ac68-2c7c4daed49c"
+										m_parameterValueType = "ID"
+										m_parameterName = "weapon_type"
+										m_parameterGroupName = ""
+									},
+									{
+										_class = "CNmGraphDocAndNode"
+										m_ID = "e77599a0-7ff5-4df7-9a3d-90fbcdd5ae63"
+										m_name = "And"
+										m_floatingComment = ""
+										m_position = [ 1040.0, 420.000031 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "f56e8085-fbcd-4109-be2a-3c113a448c79"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "b98c289f-cb7d-4c32-84db-0c1433c63b4e"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "d93f2a4d-227f-4ddd-ad97-aa72f6a7c2ce"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+									},
+									{
+										_class = "CNmGraphDocIDComparisonNode"
+										m_ID = "ef7e61fb-f17f-466b-8e2d-ca3d9a7ca00e"
+										m_name = "ID Comparison"
+										m_floatingComment = ""
+										m_position = [ 520.0, 358.299255 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "7524742b-80e7-4efe-87f8-fa1ac16c373d"
+												m_name = "ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "596b0e35-dda0-48c2-b9f7-157d57984b2b"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_comparison = "Matches"
+										m_values = 
+										[
+											"action_deploy",
+										]
+									},
+									{
+										_class = "CNmGraphDocIDParameterReferenceNode"
+										m_ID = "237c7683-83f7-4406-b67a-36afd98876a4"
+										m_name = "action"
+										m_floatingComment = ""
+										m_position = [ 0.0, 139.526688 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "8fb941c4-de1f-42f8-a116-dd69899ecf68"
+												m_name = "Value"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "3566b306-527b-4162-a14a-7ccb3012c0ca"
+										m_parameterValueType = "ID"
+										m_parameterName = "action"
+										m_parameterGroupName = ""
+									},
+									{
+										_class = "CNmGraphDocNotNode"
+										m_ID = "f64aceff-054d-4bf6-8f8a-ea815b75ac5c"
+										m_name = "Not"
+										m_floatingComment = ""
+										m_position = [ 520.0, 498.299255 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "caef1d74-faf9-42f8-ba7a-aed7e1657f91"
+												m_name = "Not"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "f7f4feec-d948-4779-b8ae-f505520c990a"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+									},
+									{
+										_class = "CNmGraphDocBoolParameterReferenceNode"
+										m_ID = "27e6cf37-c82d-4c36-954c-b3f9ae998760"
+										m_name = "is_defusing"
+										m_floatingComment = ""
+										m_position = [ 0.0, 526.526672 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "645a7382-77a6-48ab-b055-36252dea999a"
+												m_name = "Value"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "013c6675-b18d-443a-b2c0-1d194466af03"
+										m_parameterValueType = "Bool"
+										m_parameterName = "is_defusing"
+										m_parameterGroupName = ""
+									},
+									{
+										_class = "CNmGraphDocAndNode"
+										m_ID = "5d48d6a7-0e33-4e8e-8361-e961afbfbb54"
+										m_name = "And"
+										m_floatingComment = ""
+										m_position = [ 1560.0, 83.516312 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "8b799837-fcc2-4b41-af4e-dff950c4e158"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "a7622b4c-33c1-46c6-bb4e-37fadd4ba76d"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "4205c99f-ab15-4d64-a48b-bdfa3927ffa9"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+									},
+									{
+										_class = "CNmGraphDocIDComparisonNode"
+										m_ID = "4d49a46f-399e-498b-ad90-7db328af1550"
+										m_name = "ID Comparison"
+										m_floatingComment = ""
+										m_position = [ 1040.0, 0.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "2e1c8aee-bdf5-40df-a8a5-7c6d126d465d"
+												m_name = "ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "03ddc52d-8bff-4647-9fe5-66fe3b60a14e"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_comparison = "Matches"
+										m_values = 
+										[
+											"action_attack",
+										]
+									},
+									{
+										_class = "CNmGraphDocAndNode"
+										m_ID = "30711a4f-3576-48e4-83d7-4298c6cf715c"
+										m_name = "And"
+										m_floatingComment = ""
+										m_position = [ 1560.0, 223.516312 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "cdd1eca3-0dd8-40a3-9574-93f765420a08"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "6534df48-5b53-4e55-b2a8-986597f70e12"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "c9b0c6fe-31cc-485c-b339-de1a6068d3d2"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+									},
+									{
+										_class = "CNmGraphDocIDComparisonNode"
+										m_ID = "864aa6a2-20b0-4d24-abde-92c77d4781cb"
+										m_name = "ID Comparison"
+										m_floatingComment = ""
+										m_position = [ 1040.0, 140.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "a3098faa-ee88-4c87-846e-274d4ac781e0"
+												m_name = "ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "f1dfe8fd-3fb6-4ba4-8f3b-f012043f51af"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_comparison = "Matches"
+										m_values = 
+										[
+											"action_idle",
+											"",
+										]
+									},
+								]
+								m_graphType = "EntryOverrideTree"
+								m_viewOffset = [ 0.0, 0.0 ]
+								m_flViewZoom = 1.0
+								m_connections = 
+								[
+									{
+										m_ID = "fc78945f-347a-4857-93f4-b21aec865c55"
+										m_fromNodeID = "876bec20-43a3-4fd1-b0d8-f2abf8a505ed"
+										m_outputPinID = "1d43b93f-de63-4aa2-a671-ca855a9a05fd"
+										m_toNodeID = "0a50e28b-4765-4cf7-9dfa-56c8f4eec5c8"
+										m_inputPinID = "3ae4f21b-c0f9-4003-ba73-3b72db9f0a08"
+									},
+									{
+										m_ID = "bdbe44d7-8b3b-446a-b264-bdc0fba2ccde"
+										m_fromNodeID = "0a50e28b-4765-4cf7-9dfa-56c8f4eec5c8"
+										m_outputPinID = "30603b8a-9dd1-4ce3-8f6d-380134899e49"
+										m_toNodeID = "47d1184c-483b-4782-b096-ce7538027a0e"
+										m_inputPinID = "c90d7dd8-e0f5-43a3-868a-ed81f7f23421"
+									},
+									{
+										m_ID = "b3d0f08b-4467-457d-bc04-a23299f0787f"
+										m_fromNodeID = "237c7683-83f7-4406-b67a-36afd98876a4"
+										m_outputPinID = "8fb941c4-de1f-42f8-a116-dd69899ecf68"
+										m_toNodeID = "ef7e61fb-f17f-466b-8e2d-ca3d9a7ca00e"
+										m_inputPinID = "7524742b-80e7-4efe-87f8-fa1ac16c373d"
+									},
+									{
+										m_ID = "a11f8c3f-d2ef-455d-86a4-dcb9f683e054"
+										m_fromNodeID = "ef7e61fb-f17f-466b-8e2d-ca3d9a7ca00e"
+										m_outputPinID = "596b0e35-dda0-48c2-b9f7-157d57984b2b"
+										m_toNodeID = "e77599a0-7ff5-4df7-9a3d-90fbcdd5ae63"
+										m_inputPinID = "f56e8085-fbcd-4109-be2a-3c113a448c79"
+									},
+									{
+										m_ID = "2cae3725-16b1-4e33-a246-c6d56ee64ae4"
+										m_fromNodeID = "27e6cf37-c82d-4c36-954c-b3f9ae998760"
+										m_outputPinID = "645a7382-77a6-48ab-b055-36252dea999a"
+										m_toNodeID = "f64aceff-054d-4bf6-8f8a-ea815b75ac5c"
+										m_inputPinID = "caef1d74-faf9-42f8-ba7a-aed7e1657f91"
+									},
+									{
+										m_ID = "7fd64c8e-8dd5-4991-8847-b67152f380c3"
+										m_fromNodeID = "f64aceff-054d-4bf6-8f8a-ea815b75ac5c"
+										m_outputPinID = "f7f4feec-d948-4779-b8ae-f505520c990a"
+										m_toNodeID = "e77599a0-7ff5-4df7-9a3d-90fbcdd5ae63"
+										m_inputPinID = "b98c289f-cb7d-4c32-84db-0c1433c63b4e"
+									},
+									{
+										m_ID = "021033d1-5c50-41de-9efc-eb61f569be7b"
+										m_fromNodeID = "e77599a0-7ff5-4df7-9a3d-90fbcdd5ae63"
+										m_outputPinID = "d93f2a4d-227f-4ddd-ad97-aa72f6a7c2ce"
+										m_toNodeID = "47d1184c-483b-4782-b096-ce7538027a0e"
+										m_inputPinID = "3feac06b-c239-46a9-97e4-be55ce5151d0"
+									},
+									{
+										m_ID = "e81fb99b-a62d-44c4-9ba5-07dbbaebe698"
+										m_fromNodeID = "47d1184c-483b-4782-b096-ce7538027a0e"
+										m_outputPinID = "aed645c8-f049-46e4-a369-9f9ac6a01423"
+										m_toNodeID = "aa9782ba-565b-41ae-854e-aeea0882f548"
+										m_inputPinID = "237c1bb6-8e96-4ee8-9a3e-72b0d081e196"
+									},
+									{
+										m_ID = "3e77ecfe-79b5-4ecb-a107-3d7c1f779cd5"
+										m_fromNodeID = "0a50e28b-4765-4cf7-9dfa-56c8f4eec5c8"
+										m_outputPinID = "30603b8a-9dd1-4ce3-8f6d-380134899e49"
+										m_toNodeID = "5d48d6a7-0e33-4e8e-8361-e961afbfbb54"
+										m_inputPinID = "8b799837-fcc2-4b41-af4e-dff950c4e158"
+									},
+									{
+										m_ID = "80dd5dc0-dbb5-47a6-9e80-50aee8d2867c"
+										m_fromNodeID = "237c7683-83f7-4406-b67a-36afd98876a4"
+										m_outputPinID = "8fb941c4-de1f-42f8-a116-dd69899ecf68"
+										m_toNodeID = "4d49a46f-399e-498b-ad90-7db328af1550"
+										m_inputPinID = "2e1c8aee-bdf5-40df-a8a5-7c6d126d465d"
+									},
+									{
+										m_ID = "71754684-b80d-4497-bae1-5fab25a2996a"
+										m_fromNodeID = "4d49a46f-399e-498b-ad90-7db328af1550"
+										m_outputPinID = "03ddc52d-8bff-4647-9fe5-66fe3b60a14e"
+										m_toNodeID = "5d48d6a7-0e33-4e8e-8361-e961afbfbb54"
+										m_inputPinID = "a7622b4c-33c1-46c6-bb4e-37fadd4ba76d"
+									},
+									{
+										m_ID = "8a316dca-3b41-4538-93a6-c2a485ed14d1"
+										m_fromNodeID = "5d48d6a7-0e33-4e8e-8361-e961afbfbb54"
+										m_outputPinID = "4205c99f-ab15-4d64-a48b-bdfa3927ffa9"
+										m_toNodeID = "aa9782ba-565b-41ae-854e-aeea0882f548"
+										m_inputPinID = "dc520e67-d6e1-4352-8ea3-84191ff1a5aa"
+									},
+									{
+										m_ID = "66992b87-1dcf-4e75-b08d-bd5ea39f30f4"
+										m_fromNodeID = "0a50e28b-4765-4cf7-9dfa-56c8f4eec5c8"
+										m_outputPinID = "30603b8a-9dd1-4ce3-8f6d-380134899e49"
+										m_toNodeID = "30711a4f-3576-48e4-83d7-4298c6cf715c"
+										m_inputPinID = "cdd1eca3-0dd8-40a3-9574-93f765420a08"
+									},
+									{
+										m_ID = "ef64cfa2-53ac-49c0-b8cc-dbcae7feae11"
+										m_fromNodeID = "237c7683-83f7-4406-b67a-36afd98876a4"
+										m_outputPinID = "8fb941c4-de1f-42f8-a116-dd69899ecf68"
+										m_toNodeID = "864aa6a2-20b0-4d24-abde-92c77d4781cb"
+										m_inputPinID = "a3098faa-ee88-4c87-846e-274d4ac781e0"
+									},
+									{
+										m_ID = "8407087d-dc02-4c5c-a447-7eadec747a20"
+										m_fromNodeID = "864aa6a2-20b0-4d24-abde-92c77d4781cb"
+										m_outputPinID = "f1dfe8fd-3fb6-4ba4-8f3b-f012043f51af"
+										m_toNodeID = "30711a4f-3576-48e4-83d7-4298c6cf715c"
+										m_inputPinID = "6534df48-5b53-4e55-b2a8-986597f70e12"
+									},
+									{
+										m_ID = "dd70ef9b-ebb2-4a09-b013-716aceb18a9d"
+										m_fromNodeID = "30711a4f-3576-48e4-83d7-4298c6cf715c"
+										m_outputPinID = "c9b0c6fe-31cc-485c-b339-de1a6068d3d2"
+										m_toNodeID = "aa9782ba-565b-41ae-854e-aeea0882f548"
+										m_inputPinID = "45c78f3a-5ee7-462c-8219-693c18d5607f"
+									},
+								]
+							}
+						},
+						{
+							_class = "CNmGraphDocGlobalTransitionConduitNode"
+							m_ID = "c825b1e0-7a0d-4efe-b03d-e15c15a72c54"
+							m_name = ""
+							m_floatingComment = ""
+							m_position = [ 0.0, 0.0 ]
+							m_pSecondaryGraph = 
+							{
+								_class = "CNmGraphDocFlowGraph"
+								m_ID = "4a71c50f-6bfc-4e9c-9625-030c672c2ad8"
+								m_nodes = 
+								[
+									{
+										_class = "CNmGraphDocGlobalTransitionNode"
+										m_ID = "008932bd-73b0-40a8-a3cd-907cf3050af3"
+										m_name = "Deploy"
+										m_floatingComment = ""
+										m_position = [ 2080.0, 186.537643 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "b911b8ec-becb-40f1-9e50-ca454d6021e7"
+												m_name = "Condition"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "86fe830c-5008-4ed0-add2-fdda9f7af1b3"
+												m_name = "Duration Override"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "6bf94503-42f3-4c3e-8a3c-fdf3bae21054"
+												m_name = "Sync Event Override"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "435d10a4-93a2-4f8a-a1f4-6fbab9f12ba7"
+												m_name = "Start Bone Mask"
+												m_type = "BoneMask"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "6c87731b-b4a0-4de9-9c8b-d228692081dc"
+												m_name = "Target Sync ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = [  ]
+										m_resultType = "Special"
+										m_flDurationSeconds = 0.1
+										m_bClampDurationToSource = false
+										m_rootMotionBlend = "Blend"
+										m_blendWeightEasing = "Linear"
+										m_flBoneMaskBlendInTimePercentage = 0.33
+										m_timeMatchMode = "None"
+										m_flTimeOffset = 0.0
+										m_bCanBeForced = false
+										m_stateID = "b91e8dc5-bcf7-4e35-b3ea-21d662d01cef"
+									},
+									{
+										_class = "CNmGraphDocAndNode"
+										m_ID = "d9bb3f59-4080-4c6f-804c-fe58479045a5"
+										m_name = "And"
+										m_floatingComment = ""
+										m_position = [ 1560.0, 186.065659 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "93c8322b-72f9-4fc3-8ea2-3b551adb1306"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "c22ca201-7a07-4189-a016-321acb4cdbcf"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "681cd2bc-e9da-446d-ace6-8120ffda5ed2"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+									},
+									{
+										_class = "CNmGraphDocIDComparisonNode"
+										m_ID = "8ae02e0d-5151-4354-86ff-b8b3e15ec466"
+										m_name = "Variation ID Comparison"
+										m_floatingComment = ""
+										m_position = [ 520.0, 0.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "eb39ba2a-01e2-4492-9c98-e7444fd2070b"
+												m_name = "ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "04680809-ae01-4be9-ac23-b9074b16c6ef"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_comparison = "Matches"
+										m_values = 
+										[
+											"weapon_molotov",
+										]
+									},
+									{
+										_class = "CNmGraphDocIDParameterReferenceNode"
+										m_ID = "73a73089-a2cb-4a32-b2aa-73998ee4f23d"
+										m_name = "weapon_type"
+										m_floatingComment = ""
+										m_position = [ 0.0, 0.0 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "a2fc5bbc-a92e-46f1-bd10-b8d043188f19"
+												m_name = "Value"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "4644afc9-b2cb-4642-ac68-2c7c4daed49c"
+										m_parameterValueType = "ID"
+										m_parameterName = "weapon_type"
+										m_parameterGroupName = ""
+									},
+									{
+										_class = "CNmGraphDocAndNode"
+										m_ID = "9cf0718f-03a4-47ed-9e57-17a9a45b4c0f"
+										m_name = "And"
+										m_floatingComment = ""
+										m_position = [ 1040.0, 422.629517 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "f59b3286-1ed0-4ac3-a3e3-d4894421a812"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "53c4ca5f-1cb1-48b0-9e0b-acef112f47c5"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "15e45553-c93b-49f4-8012-0a4f274c8d7b"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+									},
+									{
+										_class = "CNmGraphDocIDComparisonNode"
+										m_ID = "381b18b6-02db-4e8f-8993-61b933e61f6a"
+										m_name = "ID Comparison"
+										m_floatingComment = ""
+										m_position = [ 520.0, 420.000031 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "79e643fe-ef04-4c2d-b322-c5c3887ba386"
+												m_name = "ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "289fac42-0904-47b6-a5b9-cb2c8144fc8b"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_comparison = "Matches"
+										m_values = 
+										[
+											"action_deploy",
+										]
+									},
+									{
+										_class = "CNmGraphDocIDParameterReferenceNode"
+										m_ID = "c94897e6-1f14-4ced-9085-d091daa19eed"
+										m_name = "action"
+										m_floatingComment = ""
+										m_position = [ 0.0, 280.0 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "9a011020-9854-4e49-84e3-45dfad120a81"
+												m_name = "Value"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "3566b306-527b-4162-a14a-7ccb3012c0ca"
+										m_parameterValueType = "ID"
+										m_parameterName = "action"
+										m_parameterGroupName = ""
+									},
+									{
+										_class = "CNmGraphDocNotNode"
+										m_ID = "c4bd83d7-bf59-49fe-a5b9-0cd068c35f80"
+										m_name = "Not"
+										m_floatingComment = ""
+										m_position = [ 520.0, 560.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "13a2f859-3b05-49e2-a481-523b90d66f55"
+												m_name = "Not"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "a413e374-be62-4d7e-8a67-61f63e209127"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+									},
+									{
+										_class = "CNmGraphDocBoolParameterReferenceNode"
+										m_ID = "7ea86837-fd1c-4496-8f60-58a8a923d404"
+										m_name = "is_defusing"
+										m_floatingComment = ""
+										m_position = [ 0.0, 560.0 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "9c40f6fa-720b-4af9-a5c8-0008d944455d"
+												m_name = "Value"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "013c6675-b18d-443a-b2c0-1d194466af03"
+										m_parameterValueType = "Bool"
+										m_parameterName = "is_defusing"
+										m_parameterGroupName = ""
+									},
+									{
+										_class = "CNmGraphDocGlobalTransitionNode"
+										m_ID = "c9f93874-a676-4b7f-bcc6-49c3b86798f0"
+										m_name = "Attack"
+										m_floatingComment = ""
+										m_position = [ 1560.0, 46.065666 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "12ef0677-bbbe-4de8-85a7-f3d1e5fcbb7a"
+												m_name = "Condition"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "2b051e97-5caf-4d43-b055-ce463ab9724a"
+												m_name = "Duration Override"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "9e0145e0-0401-46f8-91fe-5a3929e7809b"
+												m_name = "Sync Event Override"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "a0a439fb-12b0-4ee5-bf65-222714d09930"
+												m_name = "Start Bone Mask"
+												m_type = "BoneMask"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "b8ec071d-1061-41cf-bac8-ff93dc697318"
+												m_name = "Target Sync ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = [  ]
+										m_resultType = "Special"
+										m_flDurationSeconds = 0.05
+										m_bClampDurationToSource = false
+										m_rootMotionBlend = "Blend"
+										m_blendWeightEasing = "Linear"
+										m_flBoneMaskBlendInTimePercentage = 0.33
+										m_timeMatchMode = "None"
+										m_flTimeOffset = 0.0
+										m_bCanBeForced = false
+										m_stateID = "fef1bd75-698d-4376-b0a9-39d31d9a9b38"
+									},
+									{
+										_class = "CNmGraphDocAndNode"
+										m_ID = "5a2c390a-81cc-48b1-9f9e-b5a3e3aa29bf"
+										m_name = "And"
+										m_floatingComment = ""
+										m_position = [ 1040.0, 77.616837 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "263fe83b-846b-4e7d-ad5b-f54f665e2571"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "3fdaa936-9507-47a0-92ef-8af2be2e790d"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "7048ac69-f6a3-4e64-bff4-fb55a9836c77"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+									},
+									{
+										_class = "CNmGraphDocIDComparisonNode"
+										m_ID = "aff1a255-878a-42df-afb6-6036f0f390b2"
+										m_name = "ID Comparison"
+										m_floatingComment = ""
+										m_position = [ 520.0, 140.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "c6dc3225-f080-44cd-8125-79c129a73914"
+												m_name = "ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "22a280e4-e57d-4855-8ef3-4515d6c43e3a"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_comparison = "Matches"
+										m_values = 
+										[
+											"action_attack",
+										]
+									},
+									{
+										_class = "CNmGraphDocGlobalTransitionNode"
+										m_ID = "c71aebb9-b845-440c-9683-561c36b4cb5f"
+										m_name = "Off"
+										m_floatingComment = ""
+										m_position = [ 1560.0, 326.065674 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "82d3c8c8-7d24-4d6d-8744-29ab4c2c837d"
+												m_name = "Condition"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "5fc7565d-6025-42a0-a683-644e06a20204"
+												m_name = "Duration Override"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "ebb5b618-c7aa-4781-ab3f-c7d5a8200e63"
+												m_name = "Sync Event Override"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "dec9e4ed-3117-4b28-8cc2-6c472e48f920"
+												m_name = "Start Bone Mask"
+												m_type = "BoneMask"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "c17b517e-ea0c-4215-8a44-026630514517"
+												m_name = "Target Sync ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = [  ]
+										m_resultType = "Special"
+										m_flDurationSeconds = 0.2
+										m_bClampDurationToSource = false
+										m_rootMotionBlend = "Blend"
+										m_blendWeightEasing = "Linear"
+										m_flBoneMaskBlendInTimePercentage = 0.33
+										m_timeMatchMode = "None"
+										m_flTimeOffset = 0.0
+										m_bCanBeForced = false
+										m_stateID = "a6fe8b82-0516-437b-948e-71cecec1825d"
+									},
+									{
+										_class = "CNmGraphDocAndNode"
+										m_ID = "6d88bf52-ff94-47b8-a0d3-ec16731ec4ff"
+										m_name = "And"
+										m_floatingComment = ""
+										m_position = [ 1040.0, 282.629517 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "f0fd2165-631d-4dfe-93c8-4e60e6ba0561"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "6ed7aefd-118b-41d5-8de1-f95ffa644c1b"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "b1272dfc-0adc-4352-80e5-9ea75c3f1a1c"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+									},
+									{
+										_class = "CNmGraphDocIDComparisonNode"
+										m_ID = "dda57f4a-a47c-4f9a-946b-c7ae3ebb773d"
+										m_name = "ID Comparison"
+										m_floatingComment = ""
+										m_position = [ 520.0, 280.000031 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "999a6052-7eb3-45db-a102-4a0bb0d913cf"
+												m_name = "ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "a9400305-bbc6-4ec0-be2c-a90b00048ebd"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_comparison = "Matches"
+										m_values = 
+										[
+											"action_idle",
+											"",
+										]
+									},
+									{
+										_class = "CNmGraphDocGlobalTransitionNode"
+										m_ID = "855c9f70-fe2d-4329-a68f-174f88937075"
+										m_name = "Deploy0"
+										m_floatingComment = ""
+										m_position = [ 0.0, 790.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "d7b4c218-f0da-4528-baaf-e0acec3538f5"
+												m_name = "Condition"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "c5ca26de-9b50-41e5-9f37-436af58a28bb"
+												m_name = "Duration Override"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "0c8a232d-ff50-4b7a-bd67-545305dd1114"
+												m_name = "Sync Event Override"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "c780a747-1d09-432f-9189-ca442e8dd74c"
+												m_name = "Start Bone Mask"
+												m_type = "BoneMask"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "2e40f965-5d0f-4adf-924a-9b413af0304d"
+												m_name = "Target Sync ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = [  ]
+										m_resultType = "Special"
+										m_flDurationSeconds = 0.2
+										m_bClampDurationToSource = false
+										m_rootMotionBlend = "Blend"
+										m_blendWeightEasing = "Linear"
+										m_flBoneMaskBlendInTimePercentage = 0.33
+										m_timeMatchMode = "None"
+										m_flTimeOffset = 0.0
+										m_bCanBeForced = false
+										m_stateID = "768aa95a-2227-46c0-a7a9-42651d6f1d74"
+									},
+								]
+								m_graphType = "GlobalTransitionConduit"
+								m_viewOffset = [ 0.0, 0.0 ]
+								m_flViewZoom = 1.0
+								m_connections = 
+								[
+									{
+										m_ID = "21d9bb75-f174-4264-b55a-7eb090789e10"
+										m_fromNodeID = "73a73089-a2cb-4a32-b2aa-73998ee4f23d"
+										m_outputPinID = "a2fc5bbc-a92e-46f1-bd10-b8d043188f19"
+										m_toNodeID = "8ae02e0d-5151-4354-86ff-b8b3e15ec466"
+										m_inputPinID = "eb39ba2a-01e2-4492-9c98-e7444fd2070b"
+									},
+									{
+										m_ID = "b7f5dd42-a67d-43a1-ae95-3b0a8a8da133"
+										m_fromNodeID = "8ae02e0d-5151-4354-86ff-b8b3e15ec466"
+										m_outputPinID = "04680809-ae01-4be9-ac23-b9074b16c6ef"
+										m_toNodeID = "d9bb3f59-4080-4c6f-804c-fe58479045a5"
+										m_inputPinID = "93c8322b-72f9-4fc3-8ea2-3b551adb1306"
+									},
+									{
+										m_ID = "083ac247-1864-4430-83e3-6be54a661115"
+										m_fromNodeID = "c94897e6-1f14-4ced-9085-d091daa19eed"
+										m_outputPinID = "9a011020-9854-4e49-84e3-45dfad120a81"
+										m_toNodeID = "381b18b6-02db-4e8f-8993-61b933e61f6a"
+										m_inputPinID = "79e643fe-ef04-4c2d-b322-c5c3887ba386"
+									},
+									{
+										m_ID = "042692f8-b59b-46fb-a355-51054f56ce40"
+										m_fromNodeID = "381b18b6-02db-4e8f-8993-61b933e61f6a"
+										m_outputPinID = "289fac42-0904-47b6-a5b9-cb2c8144fc8b"
+										m_toNodeID = "9cf0718f-03a4-47ed-9e57-17a9a45b4c0f"
+										m_inputPinID = "f59b3286-1ed0-4ac3-a3e3-d4894421a812"
+									},
+									{
+										m_ID = "de182502-2407-4afc-b691-151a12ec9705"
+										m_fromNodeID = "7ea86837-fd1c-4496-8f60-58a8a923d404"
+										m_outputPinID = "9c40f6fa-720b-4af9-a5c8-0008d944455d"
+										m_toNodeID = "c4bd83d7-bf59-49fe-a5b9-0cd068c35f80"
+										m_inputPinID = "13a2f859-3b05-49e2-a481-523b90d66f55"
+									},
+									{
+										m_ID = "620a01ae-e91e-43db-8bd1-0669cbb5d6c0"
+										m_fromNodeID = "c4bd83d7-bf59-49fe-a5b9-0cd068c35f80"
+										m_outputPinID = "a413e374-be62-4d7e-8a67-61f63e209127"
+										m_toNodeID = "9cf0718f-03a4-47ed-9e57-17a9a45b4c0f"
+										m_inputPinID = "53c4ca5f-1cb1-48b0-9e0b-acef112f47c5"
+									},
+									{
+										m_ID = "9384cdf0-3669-4574-add2-0292c2da9f8a"
+										m_fromNodeID = "9cf0718f-03a4-47ed-9e57-17a9a45b4c0f"
+										m_outputPinID = "15e45553-c93b-49f4-8012-0a4f274c8d7b"
+										m_toNodeID = "d9bb3f59-4080-4c6f-804c-fe58479045a5"
+										m_inputPinID = "c22ca201-7a07-4189-a016-321acb4cdbcf"
+									},
+									{
+										m_ID = "15a7fe41-3d47-42e1-8289-a1d595d922da"
+										m_fromNodeID = "d9bb3f59-4080-4c6f-804c-fe58479045a5"
+										m_outputPinID = "681cd2bc-e9da-446d-ace6-8120ffda5ed2"
+										m_toNodeID = "008932bd-73b0-40a8-a3cd-907cf3050af3"
+										m_inputPinID = "b911b8ec-becb-40f1-9e50-ca454d6021e7"
+									},
+									{
+										m_ID = "ebda6c64-6dde-4ccf-80ed-dcb701a403de"
+										m_fromNodeID = "8ae02e0d-5151-4354-86ff-b8b3e15ec466"
+										m_outputPinID = "04680809-ae01-4be9-ac23-b9074b16c6ef"
+										m_toNodeID = "5a2c390a-81cc-48b1-9f9e-b5a3e3aa29bf"
+										m_inputPinID = "263fe83b-846b-4e7d-ad5b-f54f665e2571"
+									},
+									{
+										m_ID = "79726416-f51d-4cf3-8c8f-91a4e748ccc7"
+										m_fromNodeID = "c94897e6-1f14-4ced-9085-d091daa19eed"
+										m_outputPinID = "9a011020-9854-4e49-84e3-45dfad120a81"
+										m_toNodeID = "aff1a255-878a-42df-afb6-6036f0f390b2"
+										m_inputPinID = "c6dc3225-f080-44cd-8125-79c129a73914"
+									},
+									{
+										m_ID = "1bad1e95-59e5-4099-9d8a-d6e6316277e9"
+										m_fromNodeID = "aff1a255-878a-42df-afb6-6036f0f390b2"
+										m_outputPinID = "22a280e4-e57d-4855-8ef3-4515d6c43e3a"
+										m_toNodeID = "5a2c390a-81cc-48b1-9f9e-b5a3e3aa29bf"
+										m_inputPinID = "3fdaa936-9507-47a0-92ef-8af2be2e790d"
+									},
+									{
+										m_ID = "c35e1766-6953-42d7-92fb-9586280f7f54"
+										m_fromNodeID = "5a2c390a-81cc-48b1-9f9e-b5a3e3aa29bf"
+										m_outputPinID = "7048ac69-f6a3-4e64-bff4-fb55a9836c77"
+										m_toNodeID = "c9f93874-a676-4b7f-bcc6-49c3b86798f0"
+										m_inputPinID = "12ef0677-bbbe-4de8-85a7-f3d1e5fcbb7a"
+									},
+									{
+										m_ID = "93c10fc2-9ab1-4b93-9d66-e64fd09e25ac"
+										m_fromNodeID = "8ae02e0d-5151-4354-86ff-b8b3e15ec466"
+										m_outputPinID = "04680809-ae01-4be9-ac23-b9074b16c6ef"
+										m_toNodeID = "6d88bf52-ff94-47b8-a0d3-ec16731ec4ff"
+										m_inputPinID = "f0fd2165-631d-4dfe-93c8-4e60e6ba0561"
+									},
+									{
+										m_ID = "dd55416e-16df-4c63-944e-64846ae196de"
+										m_fromNodeID = "c94897e6-1f14-4ced-9085-d091daa19eed"
+										m_outputPinID = "9a011020-9854-4e49-84e3-45dfad120a81"
+										m_toNodeID = "dda57f4a-a47c-4f9a-946b-c7ae3ebb773d"
+										m_inputPinID = "999a6052-7eb3-45db-a102-4a0bb0d913cf"
+									},
+									{
+										m_ID = "8d555431-99ea-4844-a229-99ec2001b45c"
+										m_fromNodeID = "dda57f4a-a47c-4f9a-946b-c7ae3ebb773d"
+										m_outputPinID = "a9400305-bbc6-4ec0-be2c-a90b00048ebd"
+										m_toNodeID = "6d88bf52-ff94-47b8-a0d3-ec16731ec4ff"
+										m_inputPinID = "6ed7aefd-118b-41d5-8de1-f95ffa644c1b"
+									},
+									{
+										m_ID = "5f8831e8-09ae-43fd-9356-659bf2bc2b40"
+										m_fromNodeID = "6d88bf52-ff94-47b8-a0d3-ec16731ec4ff"
+										m_outputPinID = "b1272dfc-0adc-4352-80e5-9ea75c3f1a1c"
+										m_toNodeID = "c71aebb9-b845-440c-9683-561c36b4cb5f"
+										m_inputPinID = "82d3c8c8-7d24-4d6d-8744-29ab4c2c837d"
+									},
+								]
+							}
+						},
+						{
+							_class = "CNmGraphDocTransitionConduitNode"
+							m_ID = "28cc0864-2d18-4c76-af14-de97c5b40ec3"
+							m_name = "Transition Conduit"
+							m_floatingComment = ""
+							m_position = [ 0.0, 0.0 ]
+							m_startStateID = "b91e8dc5-bcf7-4e35-b3ea-21d662d01cef"
+							m_endStateID = "a6fe8b82-0516-437b-948e-71cecec1825d"
+							m_pSecondaryGraph = 
+							{
+								_class = "CNmGraphDocFlowGraph"
+								m_ID = "2b4ae247-7606-4218-9779-a95a7ff74cec"
+								m_nodes = 
+								[
+									{
+										_class = "CNmGraphDocTransitionNode"
+										m_ID = "d8f1be35-c322-42d2-bd05-09826b8c5144"
+										m_name = "Transition"
+										m_floatingComment = ""
+										m_position = [ 1560.0, 68.865738 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "07938ae4-163d-42e0-8c97-a33d668a6d06"
+												m_name = "Condition"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "1b8f4110-285c-4f68-8b3f-32da2d0a640e"
+												m_name = "Duration Override"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "bd7f8ccb-a566-40ed-a282-22f2a43cc8c1"
+												m_name = "Sync Event Override"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "50fb7e0a-5d98-48df-ae82-82637cf7dfd2"
+												m_name = "Start Bone Mask"
+												m_type = "BoneMask"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "10f2050b-9fc4-4923-9700-b401ff33c7b8"
+												m_name = "Target Sync ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = [  ]
+										m_resultType = "Special"
+										m_flDurationSeconds = 0.2
+										m_bClampDurationToSource = false
+										m_rootMotionBlend = "Blend"
+										m_blendWeightEasing = "Linear"
+										m_flBoneMaskBlendInTimePercentage = 0.33
+										m_timeMatchMode = "None"
+										m_flTimeOffset = 0.0
+										m_bCanBeForced = false
+									},
+									{
+										_class = "CNmGraphDocAndNode"
+										m_ID = "3f297caa-bc81-4d1a-9ca3-648a630abeb5"
+										m_name = "And"
+										m_floatingComment = ""
+										m_position = [ 1040.0, 69.405869 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "886f4942-1ca5-43cc-8757-7127352543a0"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "934003a2-340a-44a3-a247-6ef79e4b0aa7"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "cd7ef79e-1648-41a5-b8b8-a8121f9c1627"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+									},
+									{
+										_class = "CNmGraphDocIDComparisonNode"
+										m_ID = "b2e7b784-f29f-4afd-a14e-79d60efb3d76"
+										m_name = "Variation ID Comparison"
+										m_floatingComment = ""
+										m_position = [ 520.0, 0.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "0390c708-005c-43dd-9bf8-ac808150d198"
+												m_name = "ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "e900123c-6e76-4365-9157-8f88afee9db8"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_comparison = "Matches"
+										m_values = 
+										[
+											"weapon_molotov",
+										]
+									},
+									{
+										_class = "CNmGraphDocIDParameterReferenceNode"
+										m_ID = "f960b530-8c91-4687-9128-635784c0554a"
+										m_name = "weapon_type"
+										m_floatingComment = ""
+										m_position = [ 0.0, 0.0 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "240f8924-3a30-4753-83a2-9f3ed21ef8fe"
+												m_name = "Value"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "4644afc9-b2cb-4642-ac68-2c7c4daed49c"
+										m_parameterValueType = "ID"
+										m_parameterName = "weapon_type"
+										m_parameterGroupName = ""
+									},
+									{
+										_class = "CNmGraphDocIDComparisonNode"
+										m_ID = "a305aa45-b568-4ff4-b29f-ea334b82b831"
+										m_name = "ID Comparison"
+										m_floatingComment = ""
+										m_position = [ 520.0, 140.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "0eb299a0-61ab-42aa-8fd2-4c19bb9dc422"
+												m_name = "ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "c6ba86f5-6006-408c-ba3c-3ee37f6f91d7"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_comparison = "Matches"
+										m_values = 
+										[
+											"action_idle",
+											"",
+										]
+									},
+									{
+										_class = "CNmGraphDocIDParameterReferenceNode"
+										m_ID = "794ab85d-77e3-4aab-991c-8a36b80ccdde"
+										m_name = "action"
+										m_floatingComment = ""
+										m_position = [ 0.0, 140.0 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "826f945d-14f1-41ae-8327-db37d6b62b89"
+												m_name = "Value"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "3566b306-527b-4162-a14a-7ccb3012c0ca"
+										m_parameterValueType = "ID"
+										m_parameterName = "action"
+										m_parameterGroupName = ""
+									},
+								]
+								m_graphType = "TransitionConduit"
+								m_viewOffset = [ 0.0, 0.0 ]
+								m_flViewZoom = 1.0
+								m_connections = 
+								[
+									{
+										m_ID = "a91d6533-cb0f-426d-8f57-b5de25d5b0c2"
+										m_fromNodeID = "f960b530-8c91-4687-9128-635784c0554a"
+										m_outputPinID = "240f8924-3a30-4753-83a2-9f3ed21ef8fe"
+										m_toNodeID = "b2e7b784-f29f-4afd-a14e-79d60efb3d76"
+										m_inputPinID = "0390c708-005c-43dd-9bf8-ac808150d198"
+									},
+									{
+										m_ID = "5747d583-debc-44dc-82a6-705bd562a214"
+										m_fromNodeID = "b2e7b784-f29f-4afd-a14e-79d60efb3d76"
+										m_outputPinID = "e900123c-6e76-4365-9157-8f88afee9db8"
+										m_toNodeID = "3f297caa-bc81-4d1a-9ca3-648a630abeb5"
+										m_inputPinID = "886f4942-1ca5-43cc-8757-7127352543a0"
+									},
+									{
+										m_ID = "6fb8f7b1-180f-410d-a8b8-333a72c2d815"
+										m_fromNodeID = "794ab85d-77e3-4aab-991c-8a36b80ccdde"
+										m_outputPinID = "826f945d-14f1-41ae-8327-db37d6b62b89"
+										m_toNodeID = "a305aa45-b568-4ff4-b29f-ea334b82b831"
+										m_inputPinID = "0eb299a0-61ab-42aa-8fd2-4c19bb9dc422"
+									},
+									{
+										m_ID = "1905cf7d-be53-4858-8745-613766f88ef1"
+										m_fromNodeID = "a305aa45-b568-4ff4-b29f-ea334b82b831"
+										m_outputPinID = "c6ba86f5-6006-408c-ba3c-3ee37f6f91d7"
+										m_toNodeID = "3f297caa-bc81-4d1a-9ca3-648a630abeb5"
+										m_inputPinID = "934003a2-340a-44a3-a247-6ef79e4b0aa7"
+									},
+									{
+										m_ID = "7a1228e5-53dd-459b-a309-b573d9d4ec39"
+										m_fromNodeID = "3f297caa-bc81-4d1a-9ca3-648a630abeb5"
+										m_outputPinID = "cd7ef79e-1648-41a5-b8b8-a8121f9c1627"
+										m_toNodeID = "d8f1be35-c322-42d2-bd05-09826b8c5144"
+										m_inputPinID = "07938ae4-163d-42e0-8c97-a33d668a6d06"
+									},
+								]
+							}
+						},
+						{
+							_class = "CNmGraphDocTransitionConduitNode"
+							m_ID = "f2d6cdc9-3313-473d-bb45-1545fa2a1a5a"
+							m_name = "Transition Conduit"
+							m_floatingComment = ""
+							m_position = [ 0.0, 0.0 ]
+							m_startStateID = "b91e8dc5-bcf7-4e35-b3ea-21d662d01cef"
+							m_endStateID = "768aa95a-2227-46c0-a7a9-42651d6f1d74"
+							m_pSecondaryGraph = 
+							{
+								_class = "CNmGraphDocFlowGraph"
+								m_ID = "6a736be9-4e5f-42a7-b8b4-b9cbd42c68c9"
+								m_nodes = 
+								[
+									{
+										_class = "CNmGraphDocTransitionNode"
+										m_ID = "9db8ea3e-e19a-41fb-9c0a-3615a3a5be44"
+										m_name = "Transition"
+										m_floatingComment = ""
+										m_position = [ 1560.0, 167.102386 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "49537f30-0f9e-43a7-a61e-400213fa7ab4"
+												m_name = "Condition"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "782bc9c6-29f4-4f93-97e9-3f52390385e5"
+												m_name = "Duration Override"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "1303babc-dc8b-4607-afd8-a43c3cb0eb77"
+												m_name = "Sync Event Override"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "97acd311-902d-4a9c-b5f4-2de44b3653d8"
+												m_name = "Start Bone Mask"
+												m_type = "BoneMask"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "ce938084-f7ee-45cc-813a-ca2d1abc75bc"
+												m_name = "Target Sync ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = [  ]
+										m_resultType = "Special"
+										m_flDurationSeconds = 0.1
+										m_bClampDurationToSource = false
+										m_rootMotionBlend = "Blend"
+										m_blendWeightEasing = "Linear"
+										m_flBoneMaskBlendInTimePercentage = 0.33
+										m_timeMatchMode = "None"
+										m_flTimeOffset = 0.0
+										m_bCanBeForced = false
+									},
+									{
+										_class = "CNmGraphDocAndNode"
+										m_ID = "08c54318-effe-4c90-91a7-13d2a2482467"
+										m_name = "And"
+										m_floatingComment = ""
+										m_position = [ 1040.0, 160.491776 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "693be7a9-cb05-4b05-846f-dd49c0449e05"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "d419e73a-1aba-4fb8-9182-8b1129b81dd2"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "9b55b649-e617-425f-ba41-29a92ac11762"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "e0b37cc5-9ea4-4cfb-86f7-6052058bb8e8"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+									},
+									{
+										_class = "CNmGraphDocIDComparisonNode"
+										m_ID = "445d3605-2ff2-4d31-9303-d2562f68062d"
+										m_name = "Variation ID Comparison"
+										m_floatingComment = ""
+										m_position = [ 520.0, 0.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "b15429e1-0b0f-45fc-9f60-0341335c762d"
+												m_name = "ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "dd08876d-0844-410f-b6b8-8f4c9eefc95c"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_comparison = "Matches"
+										m_values = 
+										[
+											"weapon_molotov",
+										]
+									},
+									{
+										_class = "CNmGraphDocIDParameterReferenceNode"
+										m_ID = "e1f1fd95-1eb8-41ad-9c9e-f87754b1d9a0"
+										m_name = "weapon_type"
+										m_floatingComment = ""
+										m_position = [ 0.0, 0.0 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "c4a00c54-7c33-4ce5-a94a-97916dd45be1"
+												m_name = "Value"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "4644afc9-b2cb-4642-ac68-2c7c4daed49c"
+										m_parameterValueType = "ID"
+										m_parameterName = "weapon_type"
+										m_parameterGroupName = ""
+									},
+									{
+										_class = "CNmGraphDocIDComparisonNode"
+										m_ID = "1f9ec30a-8c32-4e52-9b31-9c42c3ef4be8"
+										m_name = "ID Comparison"
+										m_floatingComment = ""
+										m_position = [ 520.0, 140.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "bf37101d-f462-46db-a1c8-bae6b3fdd112"
+												m_name = "ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "fc5c0aad-c04d-4cc3-91e8-480d2162262a"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_comparison = "Matches"
+										m_values = 
+										[
+											"action_deploy",
+										]
+									},
+									{
+										_class = "CNmGraphDocIDParameterReferenceNode"
+										m_ID = "0719199c-ac7b-4dd3-a998-72fa818be961"
+										m_name = "action"
+										m_floatingComment = ""
+										m_position = [ 0.0, 140.0 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "436346f2-d13b-494d-814c-941c75b85f26"
+												m_name = "Value"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "3566b306-527b-4162-a14a-7ccb3012c0ca"
+										m_parameterValueType = "ID"
+										m_parameterName = "action"
+										m_parameterGroupName = ""
+									},
+									{
+										_class = "CNmGraphDocBoolParameterReferenceNode"
+										m_ID = "e4b677a6-4b7b-40a6-beca-c8541e7d55a6"
+										m_name = "action_reset"
+										m_floatingComment = ""
+										m_position = [ 520.0, 280.0 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "5c912141-9cd3-42fd-b753-d16ca5478994"
+												m_name = "Value"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "9825cf7a-615c-4bdb-8f7c-f3e4269b810a"
+										m_parameterValueType = "Bool"
+										m_parameterName = "action_reset"
+										m_parameterGroupName = ""
+									},
+								]
+								m_graphType = "TransitionConduit"
+								m_viewOffset = [ 0.0, 0.0 ]
+								m_flViewZoom = 1.0
+								m_connections = 
+								[
+									{
+										m_ID = "885ff388-fc92-4430-bfdb-d000975bb768"
+										m_fromNodeID = "e1f1fd95-1eb8-41ad-9c9e-f87754b1d9a0"
+										m_outputPinID = "c4a00c54-7c33-4ce5-a94a-97916dd45be1"
+										m_toNodeID = "445d3605-2ff2-4d31-9303-d2562f68062d"
+										m_inputPinID = "b15429e1-0b0f-45fc-9f60-0341335c762d"
+									},
+									{
+										m_ID = "273c2737-cdac-420e-872d-28df0360d228"
+										m_fromNodeID = "445d3605-2ff2-4d31-9303-d2562f68062d"
+										m_outputPinID = "dd08876d-0844-410f-b6b8-8f4c9eefc95c"
+										m_toNodeID = "08c54318-effe-4c90-91a7-13d2a2482467"
+										m_inputPinID = "693be7a9-cb05-4b05-846f-dd49c0449e05"
+									},
+									{
+										m_ID = "07e84f8d-2935-4011-bfb7-6bc72b737a54"
+										m_fromNodeID = "0719199c-ac7b-4dd3-a998-72fa818be961"
+										m_outputPinID = "436346f2-d13b-494d-814c-941c75b85f26"
+										m_toNodeID = "1f9ec30a-8c32-4e52-9b31-9c42c3ef4be8"
+										m_inputPinID = "bf37101d-f462-46db-a1c8-bae6b3fdd112"
+									},
+									{
+										m_ID = "639f82e8-b455-49ad-85f3-03ba8f831467"
+										m_fromNodeID = "1f9ec30a-8c32-4e52-9b31-9c42c3ef4be8"
+										m_outputPinID = "fc5c0aad-c04d-4cc3-91e8-480d2162262a"
+										m_toNodeID = "08c54318-effe-4c90-91a7-13d2a2482467"
+										m_inputPinID = "d419e73a-1aba-4fb8-9182-8b1129b81dd2"
+									},
+									{
+										m_ID = "2457f768-f6eb-4379-96df-08bf5a7f644d"
+										m_fromNodeID = "e4b677a6-4b7b-40a6-beca-c8541e7d55a6"
+										m_outputPinID = "5c912141-9cd3-42fd-b753-d16ca5478994"
+										m_toNodeID = "08c54318-effe-4c90-91a7-13d2a2482467"
+										m_inputPinID = "9b55b649-e617-425f-ba41-29a92ac11762"
+									},
+									{
+										m_ID = "6ed75db0-a2b7-4652-b6ed-6d7011111d66"
+										m_fromNodeID = "08c54318-effe-4c90-91a7-13d2a2482467"
+										m_outputPinID = "e0b37cc5-9ea4-4cfb-86f7-6052058bb8e8"
+										m_toNodeID = "9db8ea3e-e19a-41fb-9c0a-3615a3a5be44"
+										m_inputPinID = "49537f30-0f9e-43a7-a61e-400213fa7ab4"
+									},
+								]
+							}
+						},
+						{
+							_class = "CNmGraphDocTransitionConduitNode"
+							m_ID = "8a773eae-e474-4b2f-8b6b-852e52ef060d"
+							m_name = "Transition Conduit"
+							m_floatingComment = ""
+							m_position = [ 0.0, 0.0 ]
+							m_startStateID = "768aa95a-2227-46c0-a7a9-42651d6f1d74"
+							m_endStateID = "b91e8dc5-bcf7-4e35-b3ea-21d662d01cef"
+							m_pSecondaryGraph = 
+							{
+								_class = "CNmGraphDocFlowGraph"
+								m_ID = "90e2a834-f0fe-4f91-9a53-9c6d6d4a75a3"
+								m_nodes = 
+								[
+									{
+										_class = "CNmGraphDocTransitionNode"
+										m_ID = "141a3a25-0e18-42cb-a802-85468717e0b1"
+										m_name = "Transition"
+										m_floatingComment = ""
+										m_position = [ 1560.0, 167.102386 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "e52b7143-374f-4fa6-b6c4-a38c900a9b8d"
+												m_name = "Condition"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "44febbd2-f7ab-489f-95cf-e1bfddb4c8ba"
+												m_name = "Duration Override"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "58bee2c8-74a4-4c04-bc83-d81f59364889"
+												m_name = "Sync Event Override"
+												m_type = "Float"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "3b894f83-408b-4b55-9872-b944a37ffe18"
+												m_name = "Start Bone Mask"
+												m_type = "BoneMask"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "a0119f56-7ac7-4b73-8373-8dfff9ecd141"
+												m_name = "Target Sync ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = [  ]
+										m_resultType = "Special"
+										m_flDurationSeconds = 0.1
+										m_bClampDurationToSource = false
+										m_rootMotionBlend = "Blend"
+										m_blendWeightEasing = "Linear"
+										m_flBoneMaskBlendInTimePercentage = 0.33
+										m_timeMatchMode = "None"
+										m_flTimeOffset = 0.0
+										m_bCanBeForced = false
+									},
+									{
+										_class = "CNmGraphDocAndNode"
+										m_ID = "e878c1d4-2c98-4c55-8e66-94fd35d3aad9"
+										m_name = "And"
+										m_floatingComment = ""
+										m_position = [ 1040.0, 160.491776 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "8b143a38-9b2e-4f1a-befd-f24fb21fe1d8"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "2a1e6e72-b46d-47cd-8e24-71e4e081fc5b"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+											{
+												m_ID = "a8cb7e54-af19-4034-af15-2bbbe9106b35"
+												m_name = "And"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "50c24800-d8cb-46d2-8e8e-04386a543efc"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+									},
+									{
+										_class = "CNmGraphDocIDComparisonNode"
+										m_ID = "cf0fc7ed-6080-44ec-a662-de7d7f2021c5"
+										m_name = "Variation ID Comparison"
+										m_floatingComment = ""
+										m_position = [ 520.0, 0.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "90ffa040-2bd7-49de-a3dd-4eb87dbf5412"
+												m_name = "ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "93a63e39-4012-4430-ba28-095bf908ccb0"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_comparison = "Matches"
+										m_values = 
+										[
+											"weapon_molotov",
+										]
+									},
+									{
+										_class = "CNmGraphDocIDParameterReferenceNode"
+										m_ID = "8216f7be-b06f-48aa-b0fa-fd4191974654"
+										m_name = "weapon_type"
+										m_floatingComment = ""
+										m_position = [ 0.0, 0.0 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "c3d1c85e-423c-4ccb-84e9-cb434b4a084b"
+												m_name = "Value"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "4644afc9-b2cb-4642-ac68-2c7c4daed49c"
+										m_parameterValueType = "ID"
+										m_parameterName = "weapon_type"
+										m_parameterGroupName = ""
+									},
+									{
+										_class = "CNmGraphDocIDComparisonNode"
+										m_ID = "72303895-260c-4e5f-b187-e5d77612481f"
+										m_name = "ID Comparison"
+										m_floatingComment = ""
+										m_position = [ 520.0, 140.0 ]
+										m_inputPins = 
+										[
+											{
+												m_ID = "2add235c-e7aa-4017-907e-a79d24327604"
+												m_name = "ID"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = false
+											},
+										]
+										m_outputPins = 
+										[
+											{
+												m_ID = "6136de7f-fd80-4e65-8fb3-d996c3972611"
+												m_name = "Result"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_comparison = "Matches"
+										m_values = 
+										[
+											"action_deploy",
+										]
+									},
+									{
+										_class = "CNmGraphDocIDParameterReferenceNode"
+										m_ID = "dcc6da13-1572-493a-9c7f-cba64e475779"
+										m_name = "action"
+										m_floatingComment = ""
+										m_position = [ 0.0, 140.0 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "715d8501-0c28-46a9-9486-42091a7e7520"
+												m_name = "Value"
+												m_type = "ID"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "3566b306-527b-4162-a14a-7ccb3012c0ca"
+										m_parameterValueType = "ID"
+										m_parameterName = "action"
+										m_parameterGroupName = ""
+									},
+									{
+										_class = "CNmGraphDocBoolParameterReferenceNode"
+										m_ID = "9a5f53c8-ad6d-4461-bc5b-4597a0fd81de"
+										m_name = "action_reset"
+										m_floatingComment = ""
+										m_position = [ 520.0, 280.0 ]
+										m_inputPins = [  ]
+										m_outputPins = 
+										[
+											{
+												m_ID = "54481b71-ffe1-4d65-a117-5f8491e954c7"
+												m_name = "Value"
+												m_type = "Bool"
+												m_bIsDynamicPin = false
+												m_bAllowMultipleOutConnections = true
+											},
+										]
+										m_parameterUUID = "9825cf7a-615c-4bdb-8f7c-f3e4269b810a"
+										m_parameterValueType = "Bool"
+										m_parameterName = "action_reset"
+										m_parameterGroupName = ""
+									},
+								]
+								m_graphType = "TransitionConduit"
+								m_viewOffset = [ 0.0, 0.0 ]
+								m_flViewZoom = 1.0
+								m_connections = 
+								[
+									{
+										m_ID = "dbda0150-1fcc-46a5-bb02-84d58724ab9c"
+										m_fromNodeID = "8216f7be-b06f-48aa-b0fa-fd4191974654"
+										m_outputPinID = "c3d1c85e-423c-4ccb-84e9-cb434b4a084b"
+										m_toNodeID = "cf0fc7ed-6080-44ec-a662-de7d7f2021c5"
+										m_inputPinID = "90ffa040-2bd7-49de-a3dd-4eb87dbf5412"
+									},
+									{
+										m_ID = "d736ecd1-8504-46db-8234-862a9a9cbf8e"
+										m_fromNodeID = "cf0fc7ed-6080-44ec-a662-de7d7f2021c5"
+										m_outputPinID = "93a63e39-4012-4430-ba28-095bf908ccb0"
+										m_toNodeID = "e878c1d4-2c98-4c55-8e66-94fd35d3aad9"
+										m_inputPinID = "8b143a38-9b2e-4f1a-befd-f24fb21fe1d8"
+									},
+									{
+										m_ID = "e8b62b49-8bfd-404c-9efe-dfd9ed488bbf"
+										m_fromNodeID = "dcc6da13-1572-493a-9c7f-cba64e475779"
+										m_outputPinID = "715d8501-0c28-46a9-9486-42091a7e7520"
+										m_toNodeID = "72303895-260c-4e5f-b187-e5d77612481f"
+										m_inputPinID = "2add235c-e7aa-4017-907e-a79d24327604"
+									},
+									{
+										m_ID = "451b38eb-a929-4d1c-8264-eb8f27eea892"
+										m_fromNodeID = "72303895-260c-4e5f-b187-e5d77612481f"
+										m_outputPinID = "6136de7f-fd80-4e65-8fb3-d996c3972611"
+										m_toNodeID = "e878c1d4-2c98-4c55-8e66-94fd35d3aad9"
+										m_inputPinID = "2a1e6e72-b46d-47cd-8e24-71e4e081fc5b"
+									},
+									{
+										m_ID = "3e2d9b3b-c25d-4947-9d51-c317ec54b05f"
+										m_fromNodeID = "9a5f53c8-ad6d-4461-bc5b-4597a0fd81de"
+										m_outputPinID = "54481b71-ffe1-4d65-a117-5f8491e954c7"
+										m_toNodeID = "e878c1d4-2c98-4c55-8e66-94fd35d3aad9"
+										m_inputPinID = "a8cb7e54-af19-4034-af15-2bbbe9106b35"
+									},
+									{
+										m_ID = "d48e92ac-4bb2-4ce3-8afd-8bbc595d28b6"
+										m_fromNodeID = "e878c1d4-2c98-4c55-8e66-94fd35d3aad9"
+										m_outputPinID = "50c24800-d8cb-46d2-8e8e-04386a543efc"
+										m_toNodeID = "141a3a25-0e18-42cb-a802-85468717e0b1"
+										m_inputPinID = "e52b7143-374f-4fa6-b6c4-a38c900a9b8d"
+									},
+								]
+							}
+						},
+					]
+					m_graphType = "StateMachine"
+					m_viewOffset = [ 0.0, 0.0 ]
+					m_flViewZoom = 1.0
+					m_entryStateID = "a6fe8b82-0516-437b-948e-71cecec1825d"
+				}
+			},
+			{
+				_class = "CNmGraphDocPoseResultNode"
+				m_ID = "ed092942-2c81-4f5f-98ae-d85d641fabc1"
+				m_name = ""
+				m_floatingComment = ""
+				m_position = [ 870.0, 460.0 ]
+				m_inputPins = 
+				[
+					{
+						m_ID = "2ddf5487-c360-4ba5-9013-6340e01f5319"
+						m_name = "Out"
+						m_type = "Pose"
+						m_bIsDynamicPin = false
+						m_bAllowMultipleOutConnections = false
+					},
+				]
+				m_outputPins = [  ]
+				m_resultType = "Pose"
+			},
+		]
+		m_graphType = "BlendTree"
+		m_viewOffset = [ 0.0, 0.0 ]
+		m_flViewZoom = 1.0
+		m_connections = 
+		[
+			{
+				m_ID = "e4c64815-7a3c-4fa2-9f41-dbce57dde52a"
+				m_fromNodeID = "f55eadbe-3f04-436e-876a-2f3d2c685397"
+				m_outputPinID = "a2bb0d78-1752-4875-9e5f-231dc2abe28d"
+				m_toNodeID = "ed092942-2c81-4f5f-98ae-d85d641fabc1"
+				m_inputPinID = "2ddf5487-c360-4ba5-9013-6340e01f5319"
+			},
+		]
+	}
+	m_variationHierarchy = 
+	{
+		m_variations = 
+		[
+			{
+				m_ID = "Default"
+				m_parentID = ""
+				m_skeleton = "animation/skeletons/characters/worldmodel.vnmskel"
+			},
+			{
+				m_ID = "molotov"
+				m_parentID = "Default"
+				m_skeleton = "animation/skeletons/characters/worldmodel.vnmskel"
+			},
+		]
+	}
+	m_debugParameterSets = [  ]
+	m_dictionaryIDSetIDs = [  ]
+}
